@@ -261,7 +261,7 @@
     "sale": "2027-01-04T19:00:00-03:00",
     "vence": null,
     "etiquetaIA": false,
-    "enEspera": false,
+    "enEspera": true,
     "descripcion": "El auto más vendido de la historia es japonés y suma más de 50 millones de unidades.\n\nFuentes:\n- Toyota Pressroom (26/08/2021): https://pressroom.toyota.com/?p=67300\n- Motor1: https://es.motor1.com/news/526448/toyota-corolla-50millones-ventas-matriculaciones/\n- Motorpasión: https://www.motorpasion.com/toyota/se-vende-toyota-corolla-cada-28-segundos-mundo-van-50-millones-unidades-vendidas-1966\n\n#toyota #corolla #récords #autos",
     "archivos": [
       "media/autos/c6-corolla/01.jpg",

@@ -99,8 +99,8 @@
     "sale": "2026-12-29T19:00:00-03:00",
     "vence": "2027-01-01T00:00:00-03:00",
     "etiquetaIA": false,
-    "enEspera": true,
-    "descripcion": "Los 10 0km más vendidos de la Argentina entre enero y noviembre de 2026. La Hilux lidera con 29.314 unidades y 5 de los 10 se fabrican en el país.\n\n¿Cuál te sorprendió?\n\nFuentes:\n- ACARA, vía La Nación (01/12/2026): https://www.lanacion.com.ar/autos/las-ventas-de-autos-mostraron-una-mejora-pero-el-ano-sigue-en-rojo-nid01122026/\n- El Destape (16/12/2026): https://www.eldestapeweb.com/motor/chau-2026-cuales-fueron-10-autos-vendidos-argentina-este-ano-20261216152755\n\n#autos #autosargentina #0km #patentamientos",
+    "enEspera": false,
+    "descripcion": "Los 10 0km más vendidos de la Argentina entre enero y noviembre de 2026. La Hilux lidera con 29.314 unidades y 5 de los 10 se fabrican en el país.\n\n¿Cuál te sorprendió?\n\nFuentes:\n- ACARA, vía La Nación (01/12/2026): https://www.lanacion.com.ar/autos/las-ventas-de-autos-mostraron-una-mejora-pero-el-ano-sigue-en-rojo-nid01122026/\n- El Destape (16/12/2026): https://www.eldestapeweb.com/motor/chau-2026-cuales-fueron-10-autos-vendidos-argentina-este-ano-20261216152755\n\nFotos (Wikimedia Commons, recortadas y editadas):\n- Hilux: Just a Man, CC BY 4.0\n- Cronos: Maxi-Napo-99, CC BY 4.0\n- CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.es\n\n#autos #autosargentina #0km #patentamientos",
     "archivos": [
       "media/autos/c2-top10-2026/01.jpg",
       "media/autos/c2-top10-2026/02.jpg",
@@ -196,8 +196,8 @@
     "sale": "2026-12-31T19:00:00-03:00",
     "vence": "2027-01-01T00:00:00-03:00",
     "etiquetaIA": false,
-    "enEspera": true,
-    "descripcion": "Toyota, Volkswagen y Fiat: el podio de marcas de 2026 hasta noviembre. Y BYD ya es novena.\n\nFuentes:\n- ACARA, vía El Economista (01/12/2026): https://eleconomista.com.ar/autos/en-noviembre-patentamientos-0-km-crecieron-mas-9-n100060\n- News Digitales (02/12/2026): https://www.newsdigitales.com/economia/351541-respiro-en-el-mercado-automotor-mas-patentamientos-en-noviembre-pero-2026-cierra-en-baja/\n\n#autos #autosargentina #mercadoautomotor",
+    "enEspera": false,
+    "descripcion": "Toyota, Volkswagen y Fiat: el podio de marcas de 2026 hasta noviembre. Y BYD ya es novena.\n\nFuentes:\n- ACARA, vía El Economista (01/12/2026): https://eleconomista.com.ar/autos/en-noviembre-patentamientos-0-km-crecieron-mas-9-n100060\n- News Digitales (02/12/2026): https://www.newsdigitales.com/economia/351541-respiro-en-el-mercado-automotor-mas-patentamientos-en-noviembre-pero-2026-cierra-en-baja/\n\nFotos (Wikimedia Commons, recortadas y editadas):\n- Fiat: Just a Man, CC BY 4.0\n- CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.es\n\n#autos #autosargentina #mercadoautomotor",
     "archivos": [
       "media/autos/c4-marcas-2026/01.jpg",
       "media/autos/c4-marcas-2026/02.jpg",
@@ -227,7 +227,7 @@
     "sale": "2027-01-02T19:00:00-03:00",
     "vence": null,
     "etiquetaIA": false,
-    "enEspera": true,
+    "enEspera": false,
     "descripcion": "Audi, Volkswagen, FIAT, Mazda y Subaru: ¿de dónde salen sus nombres? Guardalo para la próxima charla de autos.\n\nFuentes:\n- Audi MediaCenter: https://audi-mediacenter.com/en/audi-307\n- Motorpasión (Audi): https://www.motorpasion.com/audi/cuatro-aros-audi-no-hablan-traccion-quattro-nacieron-fusion-sobrevivieron-a-guerra-explican-historia-marca\n- MoneyWeek (Volkswagen): https://moneyweek.com/392901/28-may-1937-the-volkswagen-car-company-is-formed\n- Marketing Directo (Volkswagen): https://www.marketingdirecto.com/imprescindibles/historia-marcas/imperio-volkswagen-por-que-es-marcas-influyentes-motor\n- Fiat: https://en.wikipedia.com/wiki/Fiat\n- Mazda (oficial): https://www.mazda.com/en/innovation/mazda-stories/mazda/behind/\n- Subaru (oficial): https://media.subaru.com/pressrelease/333/1/origin-subaru\n\n#autos #curiosidades #marcasdeautos",
     "archivos": [
       "media/autos/c3-nombres/01.jpg",
@@ -261,7 +261,7 @@
     "sale": "2027-01-04T19:00:00-03:00",
     "vence": null,
     "etiquetaIA": false,
-    "enEspera": true,
+    "enEspera": false,
     "descripcion": "El auto más vendido de la historia es japonés y suma más de 50 millones de unidades.\n\nFuentes:\n- Toyota Pressroom (26/08/2021): https://pressroom.toyota.com/?p=67300\n- Motor1: https://es.motor1.com/news/526448/toyota-corolla-50millones-ventas-matriculaciones/\n- Motorpasión: https://www.motorpasion.com/toyota/se-vende-toyota-corolla-cada-28-segundos-mundo-van-50-millones-unidades-vendidas-1966\n\n#toyota #corolla #récords #autos",
     "archivos": [
       "media/autos/c6-corolla/01.jpg",
@@ -279,8 +279,8 @@
     "sale": "2027-01-05T19:00:00-03:00",
     "vence": null,
     "etiquetaIA": false,
-    "enEspera": true,
-    "descripcion": "Falcon o 504: dos íconos fabricados en la Argentina durante décadas. La diferencia final fue de 2.484 unidades. ¿De qué lado estás?\n\nFuentes:\n- Parabrisas: https://parabrisas.perfil.com/noticias/novedades/ford-falcon-peugeot-504-unidades-produccion-argentina-nacional.phtml\n- Ford Falcon (Argentina), Wikipedia: https://en.wikipedia.org/wiki/Ford_Falcon_(Argentina)\n\n#falcon #peugeot504 #autosclasicos #autosargentina",
+    "enEspera": false,
+    "descripcion": "Falcon o 504: dos íconos fabricados en la Argentina durante décadas. La diferencia final fue de 2.484 unidades. ¿De qué lado estás?\n\nFuentes:\n- Parabrisas: https://parabrisas.perfil.com/noticias/novedades/ford-falcon-peugeot-504-unidades-produccion-argentina-nacional.phtml\n- Ford Falcon (Argentina), Wikipedia: https://en.wikipedia.org/wiki/Ford_Falcon_(Argentina)\n\nFotos (Wikimedia Commons, recortadas y editadas):\n- Falcon rojo: Maxi-Napo-99, CC BY 4.0\n- Falcon claro: Just a Man, CC BY 4.0\n- Planta: autor desconocido, dominio público\n- CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.es\n\n#falcon #peugeot504 #autosclasicos #autosargentina",
     "archivos": [
       "media/autos/c5-falcon-504/01.jpg",
       "media/autos/c5-falcon-504/02.jpg",

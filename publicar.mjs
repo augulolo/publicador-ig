@@ -5,7 +5,8 @@ import { existsSync, readFileSync, writeFileSync } from "node:fs";
 
 const API = "https://graph.instagram.com/v27.0";
 const REAL = process.argv.includes("--publicar");
-const BASE = process.env.MEDIA_BASE_URL?.replace(/\/$/, "");
+const CONFIG = JSON.parse(readFileSync(new URL("config.json", import.meta.url), "utf8"));
+const BASE = CONFIG.mediaBaseUrl;
 const TOKENS = {
   autos: process.env.IG_AUTOS_ACCESS_TOKEN,
   finanzas: process.env.IG_FINANZAS_ACCESS_TOKEN,
@@ -70,7 +71,10 @@ async function publicar(pieza, token) {
 
 const ahora = process.env.AHORA ? new Date(process.env.AHORA) : new Date();
 if (REAL && process.env.AHORA) throw new Error("AHORA solo sirve para el simulacro");
-if (REAL && !BASE) throw new Error("Falta MEDIA_BASE_URL");
+if (REAL && !CONFIG.activo) {
+  console.log("El publicador está apagado (config.json, activo: false)");
+  process.exit(0);
+}
 let fallas = 0;
 const cuentasUsadas = new Set();
 

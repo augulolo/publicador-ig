@@ -10,8 +10,6 @@ concurrency:
   group: publicar
 jobs:
   publicar:
-    # Interruptor: solo corre con la variable ACTIVO en "si".
-    if: vars.ACTIVO == 'si'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -21,7 +19,6 @@ jobs:
           node-version: 24
       - run: node publicar.mjs --publicar
         env:
-          MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL }}
           IG_AUTOS_ACCESS_TOKEN: ${{ secrets.IG_AUTOS_ACCESS_TOKEN }}
           IG_FINANZAS_ACCESS_TOKEN: ${{ secrets.IG_FINANZAS_ACCESS_TOKEN }}
           IG_EMPRENDIMIENTO_ACCESS_TOKEN: ${{ secrets.IG_EMPRENDIMIENTO_ACCESS_TOKEN }}

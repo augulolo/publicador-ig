@@ -1,0 +1,292 @@
+[
+  {
+    "id": "finanzas/f1-bienvenida",
+    "cuenta": "finanzas",
+    "usuario": "platacontada",
+    "tipo": "carrusel",
+    "sale": "2026-12-28T12:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": false,
+    "descripcion": "Bienvenidos a Plata Contada.\n\nEsta cuenta nace de las ganas de explicar en simple lo que pasa con la plata: precios, sueldos, tasas, ahorro e historia. Siempre con fuente y sin recomendar inversiones.\n\n¿Qué tema de plata nunca te explicaron bien?\n\nContenido educativo. No es asesoramiento financiero.\n\n#finanzaspersonales #educacionfinanciera #argentina",
+    "archivos": [
+      "media/finanzas/f1-bienvenida/01.jpg",
+      "media/finanzas/f1-bienvenida/02.jpg",
+      "media/finanzas/f1-bienvenida/03.jpg",
+      "media/finanzas/f1-bienvenida/04.jpg",
+      "media/finanzas/f1-bienvenida/05.jpg"
+    ]
+  },
+  {
+    "id": "emprendimiento/e1-bienvenida",
+    "cuenta": "emprendimiento",
+    "usuario": "escalinata.ar",
+    "tipo": "carrusel",
+    "sale": "2026-12-28T18:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": false,
+    "descripcion": "Bienvenidos a Escalinata.\n\nEsta cuenta nace de la curiosidad por cómo se arma un negocio y de las ganas de compartirlo con quien está emprendiendo: casos reales, números y herramientas. Sin humo y con fuente.\n\n¿Qué estás armando? Contanos en los comentarios.\n\n#emprender #emprendedores #pymes",
+    "archivos": [
+      "media/emprendimiento/e1-bienvenida/01.jpg",
+      "media/emprendimiento/e1-bienvenida/02.jpg",
+      "media/emprendimiento/e1-bienvenida/03.jpg",
+      "media/emprendimiento/e1-bienvenida/04.jpg",
+      "media/emprendimiento/e1-bienvenida/05.jpg"
+    ]
+  },
+  {
+    "id": "autos/c1-bienvenida",
+    "cuenta": "autos",
+    "usuario": "cajadecambiosar",
+    "tipo": "carrusel",
+    "sale": "2026-12-28T19:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": false,
+    "descripcion": "Bienvenidos a Caja de Cambios. 🚗\n\nEsta cuenta nace del gusto por los autos y de las ganas de aportar un granito de arena a su cultura. Cada día, un dato: historia argentina, mercado, curiosidades y récords. Y una sola regla: si no tiene fuente, no se publica.\n\n¿Cuál es el auto que más recordás? Te leemos en los comentarios.\n\n#autos #autosargentina #datosdeautos",
+    "archivos": [
+      "media/autos/c1-bienvenida/01.jpg",
+      "media/autos/c1-bienvenida/02.jpg",
+      "media/autos/c1-bienvenida/03.jpg",
+      "media/autos/c1-bienvenida/04.jpg",
+      "media/autos/c1-bienvenida/05.jpg"
+    ]
+  },
+  {
+    "id": "finanzas/f2-inflacion",
+    "cuenta": "finanzas",
+    "usuario": "platacontada",
+    "tipo": "carrusel",
+    "sale": "2026-12-29T12:00:00-03:00",
+    "vence": "2027-01-12T00:00:00-03:00",
+    "etiquetaIA": false,
+    "enEspera": true,
+    "descripcion": "La inflación de noviembre fue 1,5%, pero no todo subió igual: vivienda, luz, agua y gas 3,5%, y alimentos y bebidas sin alcohol 0,1%. Acá te contamos cómo se mide y las tres formas de leerla.\n\n¿En qué gasto notaste más la suba?\n\nContenido educativo. No es asesoramiento financiero.\n\nFuentes:\n- INDEC, IPC de noviembre de 2026 (cuadros 1 a 3 y anexo metodológico): https://www.indec.gob.ar/uploads/informesdeprensa/ipc_12_26B18011914A.pdf\n\n#inflacion #indec #finanzaspersonales #educacionfinanciera",
+    "archivos": [
+      "media/finanzas/f2-inflacion/01.jpg",
+      "media/finanzas/f2-inflacion/02.jpg",
+      "media/finanzas/f2-inflacion/03.jpg",
+      "media/finanzas/f2-inflacion/04.jpg",
+      "media/finanzas/f2-inflacion/05.jpg",
+      "media/finanzas/f2-inflacion/06.jpg"
+    ]
+  },
+  {
+    "id": "emprendimiento/e2-dyson",
+    "cuenta": "emprendimiento",
+    "usuario": "escalinata.ar",
+    "tipo": "carrusel",
+    "sale": "2026-12-29T18:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": true,
+    "descripcion": "James Dyson hizo 5.127 prototipos en cinco años hasta que su aspiradora sin bolsa funcionó. Y ahí empezó el otro problema: los grandes fabricantes no la quisieron.\n\n¿Cuántas versiones lleva tu proyecto?\n\nFuentes:\n- London Business School (12/10/2016): https://www.london.edu/think/diie-innovation-icons-dyson\n- Diari Ara: https://en.ara.cat/business/more-than-5-000-prototypes-the-price-dyson-paid-to-create-the-bagless-vacuum-cleaner_1_5595613.html\n- Wikipedia: https://en.wikipedia.org/wiki/James_Dyson\n\n#emprender #innovacion #dyson #historiasdenegocios",
+    "archivos": [
+      "media/emprendimiento/e2-dyson/01.jpg",
+      "media/emprendimiento/e2-dyson/02.jpg",
+      "media/emprendimiento/e2-dyson/03.jpg",
+      "media/emprendimiento/e2-dyson/04.jpg",
+      "media/emprendimiento/e2-dyson/05.jpg",
+      "media/emprendimiento/e2-dyson/06.jpg"
+    ]
+  },
+  {
+    "id": "autos/c2-top10-2026",
+    "cuenta": "autos",
+    "usuario": "cajadecambiosar",
+    "tipo": "carrusel",
+    "sale": "2026-12-29T19:00:00-03:00",
+    "vence": "2027-01-01T00:00:00-03:00",
+    "etiquetaIA": false,
+    "enEspera": true,
+    "descripcion": "Los 10 0km más vendidos de la Argentina entre enero y noviembre de 2026. La Hilux lidera con 29.314 unidades y 5 de los 10 se fabrican en el país.\n\n¿Cuál te sorprendió?\n\nFuentes:\n- ACARA, vía La Nación (01/12/2026): https://www.lanacion.com.ar/autos/las-ventas-de-autos-mostraron-una-mejora-pero-el-ano-sigue-en-rojo-nid01122026/\n- El Destape (16/12/2026): https://www.eldestapeweb.com/motor/chau-2026-cuales-fueron-10-autos-vendidos-argentina-este-ano-20261216152755\n\n#autos #autosargentina #0km #patentamientos",
+    "archivos": [
+      "media/autos/c2-top10-2026/01.jpg",
+      "media/autos/c2-top10-2026/02.jpg",
+      "media/autos/c2-top10-2026/03.jpg",
+      "media/autos/c2-top10-2026/04.jpg",
+      "media/autos/c2-top10-2026/05.jpg"
+    ]
+  },
+  {
+    "id": "finanzas/r1-billete-millon",
+    "cuenta": "finanzas",
+    "usuario": "platacontada",
+    "tipo": "reel",
+    "sale": "2026-12-30T12:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": true,
+    "enEspera": false,
+    "descripcion": "En 1981 hubo un billete de un millón de pesos. Le sacaron 4 ceros, después 3 y después 4 más. Hoy harían falta 100.000 de esos billetes para juntar un peso.\n\n¿Tenés alguno guardado en tu casa?\n\nContenido educativo. No es asesoramiento financiero.\n\nFuente: BCRA.\nFotos: Casa de Moneda (CC BY 4.0), Elsapucai (dominio público) y Casa Rosada (CC BY 2.5 AR), vía Wikimedia Commons.\n\n#historiaargentina #billetes #educacionfinanciera",
+    "archivos": [
+      "media/finanzas/r1-billete-millon/reel.mp4"
+    ]
+  },
+  {
+    "id": "emprendimiento/r1-havanna",
+    "cuenta": "emprendimiento",
+    "usuario": "escalinata.ar",
+    "tipo": "reel",
+    "sale": "2026-12-30T18:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": true,
+    "enEspera": false,
+    "descripcion": "Havanna no nació vendiendo alfajores: era una confitería nocturna de Mar del Plata. Su dueño vio que la plata estaba en otro lado, se asoció con dos fabricantes y pasaron seis meses buscando la receta.\n\n¿Qué cambiarías hoy de tu negocio?\n\nFuentes: La Capital de Mar del Plata, El Cronista y iProfesional.\nFotos: longhorndave, JohnSeb (CC BY 2.0, Flickr), Madamebiblio (CC BY 4.0) y dominio público, vía Wikimedia Commons.\n\n#emprender #negocios #havanna",
+    "archivos": [
+      "media/emprendimiento/r1-havanna/reel.mp4"
+    ]
+  },
+  {
+    "id": "autos/r3-hilux",
+    "cuenta": "autos",
+    "usuario": "cajadecambiosar",
+    "tipo": "reel",
+    "sale": "2026-12-30T19:00:00-03:00",
+    "vence": "2027-01-01T00:00:00-03:00",
+    "etiquetaIA": true,
+    "enEspera": false,
+    "descripcion": "El vehículo más vendido de la Argentina en 2026 no fue un auto.\n\nFuentes:\n- ACARA, vía La Nación (01/12/2026): https://www.lanacion.com.ar/autos/las-ventas-de-autos-mostraron-una-mejora-pero-el-ano-sigue-en-rojo-nid01122026/\n- Autotest: https://autotest.com.ar/noticias/toyota-hilux-volvio-a-liderar-y-fiat-cronos-ocupo-el-segundo-lugar-los-10-autos-mas-vendidos-de-noviembre/\n- El Economista: https://eleconomista.com.ar/autos/en-noviembre-patentamientos-0-km-crecieron-mas-9-n100060\n- Ámbito (Hilux de Zárate): https://www.ambito.com/autos/modelos-nacionales-resisten-el-avance-los-importados-y-dominan-el-ranking-ventas-n6254578\n\nImágenes (Wikimedia Commons, recortadas y editadas):\n- Maxi-Napo-99, Just a Man y DestinationFearFan, CC BY 4.0\n- Captainmorlypogi1959 y Aethonatic, CC0\n- CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.es\n- La primera imagen se generó con IA\n\n#hilux #toyota #autosargentina",
+    "archivos": [
+      "media/autos/r3-hilux/reel.mp4"
+    ]
+  },
+  {
+    "id": "finanzas/f3-trece-ceros",
+    "cuenta": "finanzas",
+    "usuario": "platacontada",
+    "tipo": "carrusel",
+    "sale": "2026-12-31T12:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": true,
+    "descripcion": "Entre 1970 y 1992 la Argentina cambió cuatro veces de moneda y le sacó 13 ceros al peso. Un peso de hoy equivale a 10 billones de los que circulaban en 1969.\n\n¿Cuál de estas monedas llegaste a usar?\n\nContenido educativo. No es asesoramiento financiero.\n\nFuentes:\n- BCRA, emisiones anteriores: https://www.bcra.gob.ar/billetes-y-monedas-emisiones-anteriores/\n- Las equivalencias con el peso actual son una cuenta propia con las relaciones del BCRA (100 × 10.000 × 1.000 × 10.000).\n\n#historiaargentina #billetes #economia #finanzaspersonales",
+    "archivos": [
+      "media/finanzas/f3-trece-ceros/01.jpg",
+      "media/finanzas/f3-trece-ceros/02.jpg",
+      "media/finanzas/f3-trece-ceros/03.jpg",
+      "media/finanzas/f3-trece-ceros/04.jpg",
+      "media/finanzas/f3-trece-ceros/05.jpg"
+    ]
+  },
+  {
+    "id": "emprendimiento/e3-equilibrio",
+    "cuenta": "emprendimiento",
+    "usuario": "escalinata.ar",
+    "tipo": "carrusel",
+    "sale": "2026-12-31T18:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": true,
+    "descripcion": "¿Cuánto tenés que vender para no perder plata? Se llama punto de equilibrio: costos fijos divididos por lo que te deja cada venta. El ejemplo de las velas usa números inventados para mostrar la cuenta.\n\nGuardalo y hacela con los tuyos.\n\nFuentes:\n- U.S. Small Business Administration: https://www.sba.gov/breakevenpointcalculator\n\n#emprender #pymes #costos #puntodeequilibrio",
+    "archivos": [
+      "media/emprendimiento/e3-equilibrio/01.jpg",
+      "media/emprendimiento/e3-equilibrio/02.jpg",
+      "media/emprendimiento/e3-equilibrio/03.jpg",
+      "media/emprendimiento/e3-equilibrio/04.jpg",
+      "media/emprendimiento/e3-equilibrio/05.jpg",
+      "media/emprendimiento/e3-equilibrio/06.jpg"
+    ]
+  },
+  {
+    "id": "autos/c4-marcas-2026",
+    "cuenta": "autos",
+    "usuario": "cajadecambiosar",
+    "tipo": "carrusel",
+    "sale": "2026-12-31T19:00:00-03:00",
+    "vence": "2027-01-01T00:00:00-03:00",
+    "etiquetaIA": false,
+    "enEspera": true,
+    "descripcion": "Toyota, Volkswagen y Fiat: el podio de marcas de 2026 hasta noviembre. Y BYD ya es novena.\n\nFuentes:\n- ACARA, vía El Economista (01/12/2026): https://eleconomista.com.ar/autos/en-noviembre-patentamientos-0-km-crecieron-mas-9-n100060\n- News Digitales (02/12/2026): https://www.newsdigitales.com/economia/351541-respiro-en-el-mercado-automotor-mas-patentamientos-en-noviembre-pero-2026-cierra-en-baja/\n\n#autos #autosargentina #mercadoautomotor",
+    "archivos": [
+      "media/autos/c4-marcas-2026/01.jpg",
+      "media/autos/c4-marcas-2026/02.jpg",
+      "media/autos/c4-marcas-2026/03.jpg",
+      "media/autos/c4-marcas-2026/04.jpg"
+    ]
+  },
+  {
+    "id": "autos/r1-torino",
+    "cuenta": "autos",
+    "usuario": "cajadecambiosar",
+    "tipo": "reel",
+    "sale": "2027-01-01T19:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": true,
+    "enEspera": false,
+    "descripcion": "Agosto de 1969: tres Torino argentinos en las 84 horas de Nürburgring. Uno dio más vueltas que nadie… y terminó cuarto.\n\nFuentes:\n- La Nación: https://www.lanacion.com.ar/autos/al-volante/y-le-torino-hizo-historia-nid628746\n- Jalopnik: https://jalopnik.com/5827242/when-argentina-ruled-the-nurburgring\n- El Gráfico: https://www.elgrafico.com.ar/articulo/1088/4862/84-horas-en-n%C3%BCrburgring-la-otra-hazania-de-fangio\n\nImágenes (Wikimedia Commons, recortadas y editadas):\n- Just a Man, CC BY 4.0\n- Raúl Quadri, Panini, Ricardo Alfieri y autores desconocidos, dominio público\n- La foto de pista es de Buenos Aires, 1967\n- CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.es\n- Algunas imágenes de ambiente se generaron con IA\n\n#torino #nurburgring #fangio #autosargentina",
+    "archivos": [
+      "media/autos/r1-torino/reel.mp4"
+    ]
+  },
+  {
+    "id": "autos/c3-nombres",
+    "cuenta": "autos",
+    "usuario": "cajadecambiosar",
+    "tipo": "carrusel",
+    "sale": "2027-01-02T19:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": true,
+    "descripcion": "Audi, Volkswagen, FIAT, Mazda y Subaru: ¿de dónde salen sus nombres? Guardalo para la próxima charla de autos.\n\nFuentes:\n- Audi MediaCenter: https://audi-mediacenter.com/en/audi-307\n- Motorpasión (Audi): https://www.motorpasion.com/audi/cuatro-aros-audi-no-hablan-traccion-quattro-nacieron-fusion-sobrevivieron-a-guerra-explican-historia-marca\n- MoneyWeek (Volkswagen): https://moneyweek.com/392901/28-may-1937-the-volkswagen-car-company-is-formed\n- Marketing Directo (Volkswagen): https://www.marketingdirecto.com/imprescindibles/historia-marcas/imperio-volkswagen-por-que-es-marcas-influyentes-motor\n- Fiat: https://en.wikipedia.com/wiki/Fiat\n- Mazda (oficial): https://www.mazda.com/en/innovation/mazda-stories/mazda/behind/\n- Subaru (oficial): https://media.subaru.com/pressrelease/333/1/origin-subaru\n\n#autos #curiosidades #marcasdeautos",
+    "archivos": [
+      "media/autos/c3-nombres/01.jpg",
+      "media/autos/c3-nombres/02.jpg",
+      "media/autos/c3-nombres/03.jpg",
+      "media/autos/c3-nombres/04.jpg",
+      "media/autos/c3-nombres/05.jpg",
+      "media/autos/c3-nombres/06.jpg",
+      "media/autos/c3-nombres/07.jpg"
+    ]
+  },
+  {
+    "id": "autos/r2-falcon",
+    "cuenta": "autos",
+    "usuario": "cajadecambiosar",
+    "tipo": "reel",
+    "sale": "2027-01-03T19:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": true,
+    "enEspera": false,
+    "descripcion": "Lo iban a fabricar unos pocos años. Duró casi tres décadas.\n\nFuentes:\n- Ford Falcon (Argentina), Wikipedia: https://en.wikipedia.org/wiki/Ford_Falcon_(Argentina)\n- iProfesional: https://www.iprofesional.com/autos/354847-ford-falcon-esplandor-al-ocaso-auto-argentino\n- iProfesional: https://www.iprofesional.com/autos/322700-ford-falcon-a-61-anos-del-nacimiento-de-un-auto-inolvidable\n- Autotest: https://autotest.com.ar/noticias/ford-falcon-60-anos-mercado-mito-argentino/\n- Parabrisas: https://parabrisas.perfil.com/noticias/historia/ford-falcon-verde-dictadura-militar-argentina-patrullero-fuerzas-armadas.phtml\n\nImágenes (Wikimedia Commons, recortadas y editadas):\n- Just a Man y Maxi-Napo-99, CC BY 4.0\n- Beatrice Murch y alefot (Flickr), CC BY 2.0\n- Ford Motor Argentina y autores desconocidos, dominio público\n- CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.es\n- CC BY 2.0: https://creativecommons.org/licenses/by/2.0/deed.es\n\n#falcon #ford #autosclasicos #autosargentina",
+    "archivos": [
+      "media/autos/r2-falcon/reel.mp4"
+    ]
+  },
+  {
+    "id": "autos/c6-corolla",
+    "cuenta": "autos",
+    "usuario": "cajadecambiosar",
+    "tipo": "carrusel",
+    "sale": "2027-01-04T19:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": true,
+    "descripcion": "El auto más vendido de la historia es japonés y suma más de 50 millones de unidades.\n\nFuentes:\n- Toyota Pressroom (26/08/2021): https://pressroom.toyota.com/?p=67300\n- Motor1: https://es.motor1.com/news/526448/toyota-corolla-50millones-ventas-matriculaciones/\n- Motorpasión: https://www.motorpasion.com/toyota/se-vende-toyota-corolla-cada-28-segundos-mundo-van-50-millones-unidades-vendidas-1966\n\n#toyota #corolla #récords #autos",
+    "archivos": [
+      "media/autos/c6-corolla/01.jpg",
+      "media/autos/c6-corolla/02.jpg",
+      "media/autos/c6-corolla/03.jpg",
+      "media/autos/c6-corolla/04.jpg",
+      "media/autos/c6-corolla/05.jpg"
+    ]
+  },
+  {
+    "id": "autos/c5-falcon-504",
+    "cuenta": "autos",
+    "usuario": "cajadecambiosar",
+    "tipo": "carrusel",
+    "sale": "2027-01-05T19:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": true,
+    "descripcion": "Falcon o 504: dos íconos fabricados en la Argentina durante décadas. La diferencia final fue de 2.484 unidades. ¿De qué lado estás?\n\nFuentes:\n- Parabrisas: https://parabrisas.perfil.com/noticias/novedades/ford-falcon-peugeot-504-unidades-produccion-argentina-nacional.phtml\n- Ford Falcon (Argentina), Wikipedia: https://en.wikipedia.org/wiki/Ford_Falcon_(Argentina)\n\n#falcon #peugeot504 #autosclasicos #autosargentina",
+    "archivos": [
+      "media/autos/c5-falcon-504/01.jpg",
+      "media/autos/c5-falcon-504/02.jpg",
+      "media/autos/c5-falcon-504/03.jpg",
+      "media/autos/c5-falcon-504/04.jpg",
+      "media/autos/c5-falcon-504/05.jpg"
+    ]
+  }
+]

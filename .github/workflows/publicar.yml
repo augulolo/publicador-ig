@@ -1,0 +1,35 @@
+name: Publicar en Instagram
+on:
+  schedule:
+    # Horas UTC. Argentina es UTC-3: 12:00, 18:00 y 19:00, con un segundo intento a la media hora.
+    - cron: "2,32 15,21,22 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publicar
+jobs:
+  publicar:
+    # Interruptor: solo corre con la variable ACTIVO en "si".
+    if: vars.ACTIVO == 'si'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node publicar.mjs --publicar
+        env:
+          MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL }}
+          IG_AUTOS_ACCESS_TOKEN: ${{ secrets.IG_AUTOS_ACCESS_TOKEN }}
+          IG_FINANZAS_ACCESS_TOKEN: ${{ secrets.IG_FINANZAS_ACCESS_TOKEN }}
+          IG_EMPRENDIMIENTO_ACCESS_TOKEN: ${{ secrets.IG_EMPRENDIMIENTO_ACCESS_TOKEN }}
+      - name: Guardar qué salió
+        if: always()
+        run: |
+          [ -f publicados.json ] || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add publicados.json
+          git diff --cached --quiet || { git commit -m "Registrar publicaciones"; git push; }

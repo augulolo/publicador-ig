@@ -1,5 +1,23 @@
 [
   {
+    "id": "cafe/k1-bienvenida",
+    "cuenta": "cafe",
+    "usuario": "cafedeorigen.ar",
+    "tipo": "carrusel",
+    "sale": "2026-12-28T09:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": false,
+    "descripcion": "Bienvenidos a Café de Origen. ☕\n\nEsta cuenta nace del amor por el café y de las ganas de aportar un granito a su cultura: orígenes, métodos, historia y mercado. Siempre con fuente.\n\n¿Cómo tomás el primero de la mañana?\n\n#cafe #cafedeespecialidad #amantesdelcafe",
+    "archivos": [
+      "media/cafe/k1-bienvenida/01.jpg",
+      "media/cafe/k1-bienvenida/02.jpg",
+      "media/cafe/k1-bienvenida/03.jpg",
+      "media/cafe/k1-bienvenida/04.jpg",
+      "media/cafe/k1-bienvenida/05.jpg"
+    ]
+  },
+  {
     "id": "finanzas/f1-bienvenida",
     "cuenta": "finanzas",
     "usuario": "platacontada",
@@ -51,6 +69,24 @@
       "media/autos/c1-bienvenida/03.jpg",
       "media/autos/c1-bienvenida/04.jpg",
       "media/autos/c1-bienvenida/05.jpg"
+    ]
+  },
+  {
+    "id": "cafe/k2-dos-paises",
+    "cuenta": "cafe",
+    "usuario": "cafedeorigen.ar",
+    "tipo": "carrusel",
+    "sale": "2026-12-29T09:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": false,
+    "descripcion": "Brasil y Vietnam producirían más de la mitad del café del mundo en la temporada 2026/27: 72,5 y 33,2 millones de bolsas sobre un total de 191,6.\n\nFijate en el paquete que tenés en casa: ¿de qué país es?\n\nFuentes:\n- USDA (diciembre de 2026), vía Daily Coffee News: https://dailycoffeenews.com/2026/12/17/global-coffee-market-outlook-record-production-persistent-risks/\n- Cosecha de Brasil, USDA vía Daily Coffee News: https://dailycoffeenews.com/2026/11/19/brazils-record-coffee-harvest-comes-with-quality-and-stock-concerns/\n- «Todos los demás» es una resta propia: 191,6 − 72,5 − 33,2 = 85,9.\n\n#cafe #brasil #vietnam #cafedeespecialidad",
+    "archivos": [
+      "media/cafe/k2-dos-paises/01.jpg",
+      "media/cafe/k2-dos-paises/02.jpg",
+      "media/cafe/k2-dos-paises/03.jpg",
+      "media/cafe/k2-dos-paises/04.jpg",
+      "media/cafe/k2-dos-paises/05.jpg"
     ]
   },
   {
@@ -110,6 +146,20 @@
     ]
   },
   {
+    "id": "cafe/r1-cabras-y-moca",
+    "cuenta": "cafe",
+    "usuario": "cafedeorigen.ar",
+    "tipo": "reel",
+    "sale": "2026-12-30T09:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": true,
+    "enEspera": false,
+    "descripcion": "La historia de las cabras de Kaldi es una leyenda: no hay pruebas. Lo que sí se sabe es que la planta viene de Etiopía, que la bebida nació en Yemen y que durante mucho tiempo salió al mundo por un solo puerto: Moca.\n\n¿Conocías de dónde viene el nombre?\n\nFuentes: El Independiente, Perfect Daily Grind y Wikipedia.\nFotos: A. Davey, Shaun D. Metcalfe, spurekar y Ai@ce (CC BY 2.0, Flickr), Plant pests and diseases (CC0) y dominio público (Wikimedia Commons). Mapa: Natural Earth.\n\n#cafe #historiadelcafe #cafedeespecialidad",
+    "archivos": [
+      "media/cafe/r1-cabras-y-moca/reel.mp4"
+    ]
+  },
+  {
     "id": "finanzas/r1-billete-millon",
     "cuenta": "finanzas",
     "usuario": "platacontada",
@@ -149,6 +199,25 @@
     "descripcion": "El vehículo más vendido de la Argentina en 2026 no fue un auto.\n\nFuentes:\n- ACARA, vía La Nación (01/12/2026): https://www.lanacion.com.ar/autos/las-ventas-de-autos-mostraron-una-mejora-pero-el-ano-sigue-en-rojo-nid01122026/\n- Autotest: https://autotest.com.ar/noticias/toyota-hilux-volvio-a-liderar-y-fiat-cronos-ocupo-el-segundo-lugar-los-10-autos-mas-vendidos-de-noviembre/\n- El Economista: https://eleconomista.com.ar/autos/en-noviembre-patentamientos-0-km-crecieron-mas-9-n100060\n- Ámbito (Hilux de Zárate): https://www.ambito.com/autos/modelos-nacionales-resisten-el-avance-los-importados-y-dominan-el-ranking-ventas-n6254578\n\nImágenes (Wikimedia Commons, recortadas y editadas):\n- Maxi-Napo-99, Just a Man y DestinationFearFan, CC BY 4.0\n- Captainmorlypogi1959 y Aethonatic, CC0\n- CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.es\n- La primera imagen se generó con IA\n\n#hilux #toyota #autosargentina",
     "archivos": [
       "media/autos/r3-hilux/reel.mp4"
+    ]
+  },
+  {
+    "id": "cafe/k3-cuanto-cafe",
+    "cuenta": "cafe",
+    "usuario": "cafedeorigen.ar",
+    "tipo": "carrusel",
+    "sale": "2026-12-31T09:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": false,
+    "descripcion": "Para café de filtro, la referencia es 55 gramos por litro de agua, entre 90 y 96 °C. Si preparás una o dos tazas y te queda flojo, probá con 7 gramos cada 100 ml.\n\nGuardalo para tu próximo café. ☕\n\nFuentes:\n- Medida de la SCA y sugerencia de 7 g cada 100 ml, CoffeeGeek: https://coffeegeek.com/blog/techniques/one-to-fourteen/\n- Temperatura, BUNN: https://resource.bunn.com/library/pdf/Coffee%20Basics_Family%20Brochure.pdf\n- Los gramos para 250 y 500 ml son una cuenta propia, redondeada.\n\n#cafe #cafedefiltro #baristaencasa #cafedeespecialidad",
+    "archivos": [
+      "media/cafe/k3-cuanto-cafe/01.jpg",
+      "media/cafe/k3-cuanto-cafe/02.jpg",
+      "media/cafe/k3-cuanto-cafe/03.jpg",
+      "media/cafe/k3-cuanto-cafe/04.jpg",
+      "media/cafe/k3-cuanto-cafe/05.jpg",
+      "media/cafe/k3-cuanto-cafe/06.jpg"
     ]
   },
   {
@@ -203,6 +272,20 @@
       "media/autos/c4-marcas-2026/02.jpg",
       "media/autos/c4-marcas-2026/03.jpg",
       "media/autos/c4-marcas-2026/04.jpg"
+    ]
+  },
+  {
+    "id": "cafe/r2-ranking-cafeina",
+    "cuenta": "cafe",
+    "usuario": "cafedeorigen.ar",
+    "tipo": "reel",
+    "sale": "2027-01-01T09:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": true,
+    "enEspera": false,
+    "descripcion": "El espresso simple tiene menos cafeína que una taza de filtro. El doble, más que las dos. Son valores de referencia de Estados Unidos: cambian con el grano, la preparación y el tamaño.\n\n¿Cuál es el tuyo?\n\nFuentes: Mayo Clinic y CSPI.\n\n#cafe #cafeina #espresso #cafedefiltro",
+    "archivos": [
+      "media/cafe/r2-ranking-cafeina/reel.mp4"
     ]
   },
   {

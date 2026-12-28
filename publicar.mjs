@@ -11,6 +11,7 @@ const TOKENS = {
   autos: process.env.IG_AUTOS_ACCESS_TOKEN,
   finanzas: process.env.IG_FINANZAS_ACCESS_TOKEN,
   emprendimiento: process.env.IG_EMPRENDIMIENTO_ACCESS_TOKEN,
+  cafe: process.env.IG_CAFE_ACCESS_TOKEN,
 };
 const ESTADO = new URL("publicados.json", import.meta.url);
 

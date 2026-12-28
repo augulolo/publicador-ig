@@ -81,6 +81,11 @@ if (REAL && !CONFIG.activo) {
 }
 let fallas = 0;
 const cuentasUsadas = new Set();
+// Si hay atraso, deja al menos tres horas entre dos publicaciones de la misma cuenta.
+for (const { id, cuenta } of calendario) {
+  const salio = publicados[id]?.fecha;
+  if (salio && ahora - new Date(salio) < 3 * 60 * 60 * 1000) cuentasUsadas.add(cuenta);
+}
 
 for (const pieza of calendario) {
   if (publicados[pieza.id] || new Date(pieza.sale) > ahora) continue;
@@ -101,9 +106,12 @@ for (const pieza of calendario) {
     console.log(`SALDRÍA  ${pieza.id} en @${pieza.usuario}`);
     continue;
   }
+  const token = TOKENS[pieza.cuenta];
+  if (!token) {
+    console.log(`SIN CLAVE ${pieza.id}: @${pieza.usuario} todavía no está conectada`);
+    continue;
+  }
   try {
-    const token = TOKENS[pieza.cuenta];
-    if (!token) throw new Error("falta el token de la cuenta");
     const id = await publicar(pieza, token);
     publicados[pieza.id] = { id, fecha: new Date().toISOString() };
     writeFileSync(ESTADO, JSON.stringify(publicados, null, 2) + "\n");

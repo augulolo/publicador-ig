@@ -303,6 +303,25 @@
     ]
   },
   {
+    "id": "cafe/2027-01-04-geisha-variedad-olvidada",
+    "cuenta": "cafe",
+    "usuario": "cafedeorigen.ar",
+    "tipo": "carrusel",
+    "sale": "2027-01-02T09:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": false,
+    "descripcion": "La variedad Geisha salió de Etiopía, pasó por Tanzania y Costa Rica, y en Panamá casi quedó en el olvido. Hasta que una familia la llevó a un concurso.\n\n¿La probaste alguna vez?\n\nFuentes:\n- World Coffee Research, ficha de Geisha (Panama): https://varieties.worldcoffeeresearch.org/varieties/geisha-panama\n- Global Coffee Report, historia de la variedad: https://www.gcrmag.com/memoirs-of-a-geisha-the-history-of-the-record-breaking-coffee-varietal\n- Daily Coffee News, el origen del nombre: https://dailycoffeenews.com/2017/11/09/is-it-geisha-or-gesha-if-anything-its-complicated/\n\n#cafe #cafedeespecialidad #geisha #panama",
+    "archivos": [
+      "media/cafe/2027-01-04-geisha-variedad-olvidada/01.jpg",
+      "media/cafe/2027-01-04-geisha-variedad-olvidada/02.jpg",
+      "media/cafe/2027-01-04-geisha-variedad-olvidada/03.jpg",
+      "media/cafe/2027-01-04-geisha-variedad-olvidada/04.jpg",
+      "media/cafe/2027-01-04-geisha-variedad-olvidada/05.jpg",
+      "media/cafe/2027-01-04-geisha-variedad-olvidada/06.jpg"
+    ]
+  },
+  {
     "id": "autos/c3-nombres",
     "cuenta": "autos",
     "usuario": "cajadecambiosar",
@@ -370,6 +389,26 @@
       "media/autos/c5-falcon-504/03.jpg",
       "media/autos/c5-falcon-504/04.jpg",
       "media/autos/c5-falcon-504/05.jpg"
+    ]
+  },
+  {
+    "id": "autos/2027-01-04-anasagasti-primer-auto",
+    "cuenta": "autos",
+    "usuario": "cajadecambiosar",
+    "tipo": "carrusel",
+    "sale": "2027-01-06T19:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": false,
+    "descripcion": "A comienzos del siglo XX, un ingeniero fabricaba en Buenos Aires autos en serie y los vendía en cuotas.\n\n¿Conocías la historia del Anasagasti?\n\nFuentes:\n- Parabrisas, el primer auto patrio: https://parabrisas.perfil.com/noticias/historia/2017-05-25-la-historia-del-anasagasti-el-primer-auto-patrio.phtml\n- Canal 26, historia de Anasagasti: https://www.canal26.com/historia/2026/11/30/fabrico-50-autos-entre-1911-y-1915-los-vendio-en-cuotas-de-200-pesos-y-compitio-en-carreras-de-5500-kilometros-en-europa-hoy-uno-se-conserva-en-buenos-aires/\n- Billiken, la primera fábrica de autos argentina: https://billiken.lat/mi-pais/cual-es-la-historia-de-la-primera-fabrica-de-autos-argentina/\n\n#autos #historiaargentina #anasagasti #autosclasicos",
+    "archivos": [
+      "media/autos/2027-01-04-anasagasti-primer-auto/01.jpg",
+      "media/autos/2027-01-04-anasagasti-primer-auto/02.jpg",
+      "media/autos/2027-01-04-anasagasti-primer-auto/03.jpg",
+      "media/autos/2027-01-04-anasagasti-primer-auto/04.jpg",
+      "media/autos/2027-01-04-anasagasti-primer-auto/05.jpg",
+      "media/autos/2027-01-04-anasagasti-primer-auto/06.jpg",
+      "media/autos/2027-01-04-anasagasti-primer-auto/07.jpg"
     ]
   }
 ]

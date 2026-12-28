@@ -3,7 +3,7 @@
 //      node publicar.mjs --publicar  publica de verdad
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 
-const API = "https://graph.instagram.com/v27.0";
+const API = "https://graph.facebook.com/v27.0";
 const REAL = process.argv.includes("--publicar");
 const CONFIG = JSON.parse(readFileSync(new URL("config.json", import.meta.url), "utf8"));
 const BASE = CONFIG.mediaBaseUrl;
@@ -42,12 +42,15 @@ async function esperarListo(contenedor, token) {
 }
 
 async function publicar(pieza, token) {
-  const perfil = await api("GET", "me", token, { fields: "user_id,username" });
-  if (perfil.username !== pieza.usuario) {
-    throw new Error(`el token es de @${perfil.username}, no de @${pieza.usuario}`);
+  // Con el inicio de sesión unificado, /me no es la cuenta: hay que buscar su id por nombre de usuario.
+  const { data: cuentas } = await api("GET", "me/assigned_instagram_accounts", token, { fields: "id,username" });
+  const cuenta = cuentas.find((c) => c.username === pieza.usuario);
+  if (!cuenta) {
+    const vistas = cuentas.map((c) => `@${c.username}`).join(", ") || "ninguna cuenta";
+    throw new Error(`el token da acceso a ${vistas}, no a @${pieza.usuario}`);
   }
   // Si una corrida anterior publicó pero no llegó a guardar el estado, no se repite.
-  const { data } = await api("GET", "me/media", token, { fields: "id,caption", limit: "50" });
+  const { data } = await api("GET", `${cuenta.id}/media`, token, { fields: "id,caption", limit: "50" });
   const repetida = data.find((m) => m.caption?.trim() === pieza.descripcion);
   if (repetida) return repetida.id;
 
@@ -55,18 +58,18 @@ async function publicar(pieza, token) {
   const urls = pieza.archivos.map((a) => `${BASE}/${a}`);
   let contenedor;
   if (pieza.tipo === "reel") {
-    contenedor = await api("POST", "me/media", token, { ...comun, media_type: "REELS", video_url: urls[0], share_to_feed: "true" });
+    contenedor = await api("POST", `${cuenta.id}/media`, token, { ...comun, media_type: "REELS", video_url: urls[0], share_to_feed: "true" });
   } else {
     const hijos = [];
     for (const url of urls) {
-      const hijo = await api("POST", "me/media", token, { image_url: url, is_carousel_item: "true" });
+      const hijo = await api("POST", `${cuenta.id}/media`, token, { image_url: url, is_carousel_item: "true" });
       await esperarListo(hijo.id, token);
       hijos.push(hijo.id);
     }
-    contenedor = await api("POST", "me/media", token, { ...comun, media_type: "CAROUSEL", children: hijos.join(",") });
+    contenedor = await api("POST", `${cuenta.id}/media`, token, { ...comun, media_type: "CAROUSEL", children: hijos.join(",") });
   }
   await esperarListo(contenedor.id, token);
-  return (await api("POST", "me/media_publish", token, { creation_id: contenedor.id })).id;
+  return (await api("POST", `${cuenta.id}/media_publish`, token, { creation_id: contenedor.id })).id;
 }
 
 const ahora = process.env.AHORA ? new Date(process.env.AHORA) : new Date();

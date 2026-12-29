@@ -1,4 +1,4 @@
-// Comprueba que cada clave sea de su cuenta. Solo lee: no publica nada ni muestra las claves.
+// Comprueba que cada clave sea de su cuenta y compara lo publicado con el calendario. Solo lee: no publica nada ni muestra las claves.
 import { readFileSync } from "node:fs";
 
 const calendario = JSON.parse(readFileSync(new URL("calendario.json", import.meta.url), "utf8"));
@@ -21,6 +21,13 @@ for (const [cuenta, usuario] of usuarios) {
     const permisos = (await leer("me/permissions")).data.filter((p) => p.status === "granted").map((p) => p.permission);
     if (!permisos.includes("instagram_content_publish")) throw new Error("falta el permiso para publicar");
     console.log(`BIEN  @${usuario}`);
+    const { data: posts } = await leer(`${propia.id}/media?fields=caption,media_type,permalink,timestamp,children{id}&limit=5`);
+    for (const p of posts) {
+      const pieza = calendario.find((c) => c.cuenta === cuenta && c.descripcion.trim() === (p.caption ?? "").trim());
+      const partes = p.children?.data.length ?? 1;
+      const bien = pieza && partes === pieza.archivos.length;
+      console.log(`  ${bien ? "igual al calendario" : "NO COINCIDE"}  ${p.timestamp}  ${pieza?.id ?? "sin pieza"}  ${partes} archivos  ${p.permalink}`);
+    }
   } catch (error) {
     fallas++;
     console.error(`MAL   @${usuario}: ${error.message}`);

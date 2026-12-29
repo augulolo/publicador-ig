@@ -87,10 +87,11 @@ if (horaArgentina < 9 || horaArgentina >= 23) {
 }
 let fallas = 0;
 const cuentasUsadas = new Set();
-// Si hay atraso, deja al menos tres horas entre dos publicaciones de la misma cuenta.
+// Un post por día y por cuenta: si hubo atraso, lo pendiente sigue al día siguiente.
+const dia = (fecha) => new Date(new Date(fecha) - 3 * 60 * 60 * 1000).toISOString().slice(0, 10);
 for (const { id, cuenta } of calendario) {
   const salio = publicados[id]?.fecha;
-  if (salio && ahora - new Date(salio) < 3 * 60 * 60 * 1000) cuentasUsadas.add(cuenta);
+  if (salio && dia(salio) === dia(ahora)) cuentasUsadas.add(cuenta);
 }
 
 for (const pieza of calendario) {
@@ -105,7 +106,6 @@ for (const pieza of calendario) {
     console.log(`VENCIDA  ${pieza.id}: no se publica, el dato quedó viejo`);
     continue;
   }
-  // Una por cuenta y corrida: si hubo atraso, no salen varias juntas.
   if (cuentasUsadas.has(pieza.cuenta)) continue;
   cuentasUsadas.add(pieza.cuenta);
   if (!REAL) {

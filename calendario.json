@@ -572,6 +572,25 @@
     ]
   },
   {
+    "id": "cafe/2027-01-05-melitta-filtro-carrusel",
+    "cuenta": "cafe",
+    "usuario": "cafedeorigen.ar",
+    "tipo": "carrusel",
+    "sale": "2027-01-06T09:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": false,
+    "descripcion": "Un recipiente agujereado y una hoja de papel secante: así empezó el filtro de Melitta Bentz.\n\n¿Vos con qué preparás el café de todos los días?\n\nFotos: vistas de Dresde de hacia 1895, publicadas por trialsanderrors en Flickr: «Altstadt, Dresden, seen from the Ministry of War» (https://www.flickr.com/photos/76204898@N00/3428161483) y «The Carola Bridge, Altstadt, Dresden» (https://www.flickr.com/photos/76204898@N00/3428975482), con licencia CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), recortadas y con el color ajustado. El resto, de Pexels.\n\nFuentes:\n- Oficina Alemana de Patentes y Marcas, lámina sobre el filtro: https://www.dpma.de/fileadmin/user_upload/Dokumente/Entdecken/Postergalerie/14_kaffeefilter.pdf\n- Wikipedia, Melitta Bentz: https://en.wikipedia.org/wiki/Melitta_Bentz\n- Wikipedia, empresa Melitta: https://en.wikipedia.org/wiki/Melitta\n\n#cafe #cafefiltrado #melitta #historiadelcafe",
+    "archivos": [
+      "media/cafe/2027-01-05-melitta-filtro-carrusel/01.jpg",
+      "media/cafe/2027-01-05-melitta-filtro-carrusel/02.jpg",
+      "media/cafe/2027-01-05-melitta-filtro-carrusel/03.jpg",
+      "media/cafe/2027-01-05-melitta-filtro-carrusel/04.jpg",
+      "media/cafe/2027-01-05-melitta-filtro-carrusel/05.jpg",
+      "media/cafe/2027-01-05-melitta-filtro-carrusel/06.jpg"
+    ]
+  },
+  {
     "id": "finanzas/2027-01-06-primera-tarjeta-diners",
     "cuenta": "finanzas",
     "usuario": "platacontada",
@@ -625,6 +644,46 @@
       "media/autos/c5-falcon-504/03.jpg",
       "media/autos/c5-falcon-504/04.jpg",
       "media/autos/c5-falcon-504/05.jpg"
+    ]
+  },
+  {
+    "id": "cafe/2027-01-06-moka-ocho-lados",
+    "cuenta": "cafe",
+    "usuario": "cafedeorigen.ar",
+    "tipo": "carrusel",
+    "sale": "2027-01-07T09:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": false,
+    "descripcion": "La moka funciona con la presión del agua caliente y tardó años en hacerse popular.\n\n¿Hay una en tu cocina?\n\nFotos: «Moka Pot», de mjhagen (https://www.flickr.com/photos/31353185@N00/3589822509), wmrice (https://www.flickr.com/photos/79366282@N00/5904034582) y Kaffeetastisch (https://www.flickr.com/photos/142146665@N02/42579816000 y https://www.flickr.com/photos/142146665@N02/42579815260), con licencia CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), recortadas y con el color ajustado. El resto, de Pexels.\n\nFuentes:\n- Imbibe: https://imbibemagazine.com/how-the-moka-pot-stood-the-test-of-time/\n- Wikipedia, cafetera moka: https://en.wikipedia.org/wiki/Moka_pot\n\n#cafe #moka #cafeencasa #historiadelcafe",
+    "archivos": [
+      "media/cafe/2027-01-06-moka-ocho-lados/01.jpg",
+      "media/cafe/2027-01-06-moka-ocho-lados/02.jpg",
+      "media/cafe/2027-01-06-moka-ocho-lados/03.jpg",
+      "media/cafe/2027-01-06-moka-ocho-lados/04.jpg",
+      "media/cafe/2027-01-06-moka-ocho-lados/05.jpg",
+      "media/cafe/2027-01-06-moka-ocho-lados/06.jpg",
+      "media/cafe/2027-01-06-moka-ocho-lados/07.jpg"
+    ]
+  },
+  {
+    "id": "finanzas/2027-01-07-como-se-calcula-aguinaldo",
+    "cuenta": "finanzas",
+    "usuario": "platacontada",
+    "tipo": "carrusel",
+    "sale": "2027-01-07T12:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": false,
+    "descripcion": "El aguinaldo es la mitad del mejor sueldo mensual de cada semestre.\n\n¿Sabías que no se calcula con el último?\n\nLos montos son de ejemplo y brutos, sin contar los descuentos. La cuenta por meses es aproximada: también se calcula por días. Hay convenios y regímenes con reglas propias.\n\nContenido educativo. No es asesoramiento financiero.\n\nFuentes:\n- Ley 23.041: https://www.argentina.gob.ar/normativa/nacional/ley-23041-28165/texto\n- iProfesional: https://www.iprofesional.com/management/313430-cuando-se-cobra-el-aguinaldo-y-como-se-calcula\n- iProfesional, aguinaldo de diciembre de 2026: https://www.iprofesional.com/management/470772-aguinaldo-de-diciembre-2026-fecha-de-cobro-y-como-calcular-el-pago\n- La Nación: https://www.lanacion.com.ar/economia/como-se-calcula-el-aguinaldo-de-diciembre-2026-nid15122026/\n- Infobae: https://www.infobae.com/economia/2026/12/04/aguinaldo-2026-hasta-cuando-me-lo-pueden-pagar-y-como-calcularlo/\n\n#aguinaldo #sueldo #finanzaspersonales #trabajo",
+    "archivos": [
+      "media/finanzas/2027-01-07-como-se-calcula-aguinaldo/01.jpg",
+      "media/finanzas/2027-01-07-como-se-calcula-aguinaldo/02.jpg",
+      "media/finanzas/2027-01-07-como-se-calcula-aguinaldo/03.jpg",
+      "media/finanzas/2027-01-07-como-se-calcula-aguinaldo/04.jpg",
+      "media/finanzas/2027-01-07-como-se-calcula-aguinaldo/05.jpg",
+      "media/finanzas/2027-01-07-como-se-calcula-aguinaldo/06.jpg",
+      "media/finanzas/2027-01-07-como-se-calcula-aguinaldo/07.jpg"
     ]
   },
   {

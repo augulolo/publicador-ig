@@ -289,6 +289,45 @@
     ]
   },
   {
+    "id": "finanzas/2027-01-04-pago-minimo-tarjeta",
+    "cuenta": "finanzas",
+    "usuario": "platacontada",
+    "tipo": "carrusel",
+    "sale": "2027-01-02T12:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": false,
+    "descripcion": "Pagar solo el mínimo deja deuda que genera intereses.\n\n¿Alguna vez miraste cuánto te cobran por financiar?\n\nContenido educativo. No es asesoramiento financiero.\n\nFuentes:\n- BCRA, tarjeta de crédito: https://www.bcra.gob.ar/tarjeta-de-credito-funcionamiento-costos-y-buenas-practicas/\n- Argentina.gob.ar, tarjeta de crédito: https://www.argentina.gob.ar/node/371108\n\n#finanzaspersonales #tarjetadecredito #presupuesto #educacionfinanciera",
+    "archivos": [
+      "media/finanzas/2027-01-04-pago-minimo-tarjeta/01.jpg",
+      "media/finanzas/2027-01-04-pago-minimo-tarjeta/02.jpg",
+      "media/finanzas/2027-01-04-pago-minimo-tarjeta/03.jpg",
+      "media/finanzas/2027-01-04-pago-minimo-tarjeta/04.jpg",
+      "media/finanzas/2027-01-04-pago-minimo-tarjeta/05.jpg",
+      "media/finanzas/2027-01-04-pago-minimo-tarjeta/06.jpg"
+    ]
+  },
+  {
+    "id": "emprendimiento/2027-01-02-zappos-fotos-zapateria",
+    "cuenta": "emprendimiento",
+    "usuario": "escalinata.ar",
+    "tipo": "carrusel",
+    "sale": "2027-01-02T18:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": false,
+    "descripcion": "El fundador de Zappos cuenta que empezó con fotos de zapatos ajenos, antes de tener stock propio.\n\n¿Qué podrías ofrecer esta semana sin comprar stock?\n\nFuentes:\n- Fortune: https://fortune.com/2012/09/05/nick-swinmurn-zappos-silent-founder\n- Wikipedia, Zappos: https://en.wikipedia.org/wiki/Zappos\n\n#emprender #validacion #ventas #negocios",
+    "archivos": [
+      "media/emprendimiento/2027-01-02-zappos-fotos-zapateria/01.jpg",
+      "media/emprendimiento/2027-01-02-zappos-fotos-zapateria/02.jpg",
+      "media/emprendimiento/2027-01-02-zappos-fotos-zapateria/03.jpg",
+      "media/emprendimiento/2027-01-02-zappos-fotos-zapateria/04.jpg",
+      "media/emprendimiento/2027-01-02-zappos-fotos-zapateria/05.jpg",
+      "media/emprendimiento/2027-01-02-zappos-fotos-zapateria/06.jpg",
+      "media/emprendimiento/2027-01-02-zappos-fotos-zapateria/07.jpg"
+    ]
+  },
+  {
     "id": "autos/r1-torino",
     "cuenta": "autos",
     "usuario": "cajadecambiosar",
@@ -322,6 +361,45 @@
     ]
   },
   {
+    "id": "finanzas/2027-01-03-precio-por-kilo",
+    "cuenta": "finanzas",
+    "usuario": "platacontada",
+    "tipo": "carrusel",
+    "sale": "2027-01-03T12:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": false,
+    "descripcion": "El precio por kilo o por litro permite comparar envases de distinto tamaño.\n\n¿Lo mirás cuando hacés las compras?\n\nLos precios son de ejemplo.\n\nContenido educativo. No es asesoramiento financiero.\n\nFuentes:\n- Boletín Oficial, Resolución 4/2025: https://www.boletinoficial.gob.ar/detalleAviso/primera/319787/20250117\n- Argentina.gob.ar, exhibición de precios: https://www.argentina.gob.ar/node/455024\n\n#supermercado #finanzaspersonales #consumidor #ahorro",
+    "archivos": [
+      "media/finanzas/2027-01-03-precio-por-kilo/01.jpg",
+      "media/finanzas/2027-01-03-precio-por-kilo/02.jpg",
+      "media/finanzas/2027-01-03-precio-por-kilo/03.jpg",
+      "media/finanzas/2027-01-03-precio-por-kilo/04.jpg",
+      "media/finanzas/2027-01-03-precio-por-kilo/05.jpg",
+      "media/finanzas/2027-01-03-precio-por-kilo/06.jpg",
+      "media/finanzas/2027-01-03-precio-por-kilo/07.jpg"
+    ]
+  },
+  {
+    "id": "emprendimiento/2027-01-03-margen-no-es-recargo",
+    "cuenta": "emprendimiento",
+    "usuario": "escalinata.ar",
+    "tipo": "carrusel",
+    "sale": "2027-01-03T18:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": false,
+    "descripcion": "Sumarle un porcentaje al costo no te deja ese mismo porcentaje de margen.\n\n¿Con cuál de los dos ponés tus precios?\n\nLos números son de ejemplo. No reemplaza a un contador.\n\nFuentes:\n- Xero: https://www.xero.com/us/glossary/margin-vs-markup/\n- Shopify: https://www.shopify.com/blog/markup-vs-margin-whats-the-difference\n\n#emprender #precios #margen #pymes",
+    "archivos": [
+      "media/emprendimiento/2027-01-03-margen-no-es-recargo/01.jpg",
+      "media/emprendimiento/2027-01-03-margen-no-es-recargo/02.jpg",
+      "media/emprendimiento/2027-01-03-margen-no-es-recargo/03.jpg",
+      "media/emprendimiento/2027-01-03-margen-no-es-recargo/04.jpg",
+      "media/emprendimiento/2027-01-03-margen-no-es-recargo/05.jpg",
+      "media/emprendimiento/2027-01-03-margen-no-es-recargo/06.jpg"
+    ]
+  },
+  {
     "id": "autos/c3-nombres",
     "cuenta": "autos",
     "usuario": "cajadecambiosar",
@@ -342,6 +420,65 @@
     ]
   },
   {
+    "id": "cafe/2027-01-06-cafe-patrimonio-unesco",
+    "cuenta": "cafe",
+    "usuario": "cafedeorigen.ar",
+    "tipo": "carrusel",
+    "sale": "2027-01-04T09:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": false,
+    "descripcion": "El café turco y el café árabe figuran en la lista de patrimonio cultural inmaterial de la UNESCO, por las costumbres que los rodean.\n\n¿Qué ritual tenés vos con el café?\n\nFuentes:\n- UNESCO, café turco: https://ich.unesco.org/en/RL/turkish-coffee-culture-and-tradition-00645\n- Wikipedia (turco), Türk kahvesi: https://tr.wikipedia.org/wiki/T%C3%BCrk_kahvesi\n- UNESCO, café árabe: https://ich.unesco.org/en/RL/arabic-coffee-a-symbol-of-generosity-01074\n- Wikipedia, Arabic coffee: https://en.wikipedia.org/wiki/Arabic_coffee\n- UNESCO, qué es el patrimonio inmaterial: https://ich.unesco.org/en/what-is-intangible-heritage-00003\n\n#cafe #unesco #culturacafetera #cafeturco",
+    "archivos": [
+      "media/cafe/2027-01-06-cafe-patrimonio-unesco/01.jpg",
+      "media/cafe/2027-01-06-cafe-patrimonio-unesco/02.jpg",
+      "media/cafe/2027-01-06-cafe-patrimonio-unesco/03.jpg",
+      "media/cafe/2027-01-06-cafe-patrimonio-unesco/04.jpg",
+      "media/cafe/2027-01-06-cafe-patrimonio-unesco/05.jpg",
+      "media/cafe/2027-01-06-cafe-patrimonio-unesco/06.jpg"
+    ]
+  },
+  {
+    "id": "finanzas/2027-01-04-arrepentimiento-compra-online",
+    "cuenta": "finanzas",
+    "usuario": "platacontada",
+    "tipo": "carrusel",
+    "sale": "2027-01-04T12:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": false,
+    "descripcion": "En las compras a distancia tenés 10 días corridos para arrepentirte, con excepciones.\n\n¿Alguna vez usaste el botón de arrepentimiento?\n\nContenido educativo. No es asesoramiento financiero.\n\nFuentes:\n- Ley 24.240, InfoLeg: https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/638/texact.htm\n- Código Civil y Comercial, InfoLeg: https://servicios.infoleg.gob.ar/infolegInternet/anexos/235000-239999/235975/texact.htm\n- Boletín Oficial, Disposición de Defensa del Consumidor: https://www.boletinoficial.gob.ar/detalleAviso/primera/330827/20250904\n\n#consumidor #comprasonline #finanzaspersonales #derechos",
+    "archivos": [
+      "media/finanzas/2027-01-04-arrepentimiento-compra-online/01.jpg",
+      "media/finanzas/2027-01-04-arrepentimiento-compra-online/02.jpg",
+      "media/finanzas/2027-01-04-arrepentimiento-compra-online/03.jpg",
+      "media/finanzas/2027-01-04-arrepentimiento-compra-online/04.jpg",
+      "media/finanzas/2027-01-04-arrepentimiento-compra-online/05.jpg",
+      "media/finanzas/2027-01-04-arrepentimiento-compra-online/06.jpg",
+      "media/finanzas/2027-01-04-arrepentimiento-compra-online/07.jpg"
+    ]
+  },
+  {
+    "id": "emprendimiento/2027-01-04-post-it-adhesivo-sin-uso",
+    "cuenta": "emprendimiento",
+    "usuario": "escalinata.ar",
+    "tipo": "carrusel",
+    "sale": "2027-01-04T18:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": false,
+    "descripcion": "El Post-it salió de un adhesivo al que al principio no le encontraban uso.\n\n¿Qué tenés vos que todavía está esperando su problema?\n\nFuentes:\n- National Inventors Hall of Fame: https://www.invent.org/inductees/arthur-l-fry\n- Wikipedia, Post-it: https://en.wikipedia.org/wiki/Post-it_note\n\n#emprender #innovacion #negocios #postit",
+    "archivos": [
+      "media/emprendimiento/2027-01-04-post-it-adhesivo-sin-uso/01.jpg",
+      "media/emprendimiento/2027-01-04-post-it-adhesivo-sin-uso/02.jpg",
+      "media/emprendimiento/2027-01-04-post-it-adhesivo-sin-uso/03.jpg",
+      "media/emprendimiento/2027-01-04-post-it-adhesivo-sin-uso/04.jpg",
+      "media/emprendimiento/2027-01-04-post-it-adhesivo-sin-uso/05.jpg",
+      "media/emprendimiento/2027-01-04-post-it-adhesivo-sin-uso/06.jpg",
+      "media/emprendimiento/2027-01-04-post-it-adhesivo-sin-uso/07.jpg"
+    ]
+  },
+  {
     "id": "autos/r2-falcon",
     "cuenta": "autos",
     "usuario": "cajadecambiosar",
@@ -353,6 +490,67 @@
     "descripcion": "Lo iban a fabricar unos pocos años. Duró casi tres décadas.\n\nFuentes:\n- Ford Falcon (Argentina), Wikipedia: https://en.wikipedia.org/wiki/Ford_Falcon_(Argentina)\n- iProfesional: https://www.iprofesional.com/autos/354847-ford-falcon-esplandor-al-ocaso-auto-argentino\n- iProfesional: https://www.iprofesional.com/autos/322700-ford-falcon-a-61-anos-del-nacimiento-de-un-auto-inolvidable\n- Autotest: https://autotest.com.ar/noticias/ford-falcon-60-anos-mercado-mito-argentino/\n- Parabrisas: https://parabrisas.perfil.com/noticias/historia/ford-falcon-verde-dictadura-militar-argentina-patrullero-fuerzas-armadas.phtml\n\nImágenes (Wikimedia Commons, recortadas y editadas):\n- Just a Man y Maxi-Napo-99, CC BY 4.0\n- Beatrice Murch y alefot (Flickr), CC BY 2.0\n- Ford Motor Argentina y autores desconocidos, dominio público\n- CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.es\n- CC BY 2.0: https://creativecommons.org/licenses/by/2.0/deed.es\n\n#falcon #ford #autosclasicos #autosargentina",
     "archivos": [
       "media/autos/r2-falcon/reel.mp4"
+    ]
+  },
+  {
+    "id": "cafe/2027-01-07-lavado-natural-honey",
+    "cuenta": "cafe",
+    "usuario": "cafedeorigen.ar",
+    "tipo": "carrusel",
+    "sale": "2027-01-05T09:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": false,
+    "descripcion": "Lavado, natural y honey son formas de sacar y secar el grano después de la cosecha.\n\n¿Qué dice la bolsa que tenés abierta?\n\nFuentes:\n- National Coffee Association: https://www.ncausa.org/About-Coffee/10-Steps-from-Seed-to-Cup\n- Counter Culture Coffee: https://counterculturecoffee.com/blogs/counter-culture-coffee/coffee-basics-honey-processing-2\n- Perfect Daily Grind: https://perfectdailygrind.com/2016/07/washed-natural-honey-coffee-processing-101/\n\n#cafe #cafedeespecialidad #origen #granosdecafe",
+    "archivos": [
+      "media/cafe/2027-01-07-lavado-natural-honey/01.jpg",
+      "media/cafe/2027-01-07-lavado-natural-honey/02.jpg",
+      "media/cafe/2027-01-07-lavado-natural-honey/03.jpg",
+      "media/cafe/2027-01-07-lavado-natural-honey/04.jpg",
+      "media/cafe/2027-01-07-lavado-natural-honey/05.jpg",
+      "media/cafe/2027-01-07-lavado-natural-honey/06.jpg",
+      "media/cafe/2027-01-07-lavado-natural-honey/07.jpg",
+      "media/cafe/2027-01-07-lavado-natural-honey/08.jpg"
+    ]
+  },
+  {
+    "id": "finanzas/2027-01-02-tna-tea",
+    "cuenta": "finanzas",
+    "usuario": "platacontada",
+    "tipo": "carrusel",
+    "sale": "2027-01-05T12:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": false,
+    "descripcion": "La TNA no cuenta los intereses sobre intereses. La TEA, sí.\n\n¿Sabías que podían ser tan distintas?\n\nLos números son de ejemplo.\n\nContenido educativo. No es asesoramiento financiero.\n\nFuentes:\n- BBVA Argentina: https://www.bbva.com.ar/economia-para-tu-dia-a-dia/ef/tarjeta-de-credito/que-es-tna-tea-y-cft-para-tarjetas-de-credito.html\n- BAE Negocios: https://www.baenegocios.com/finanzas/plazo-fijo-la-magia-del-interes-compuesto-multiplica-la-ganancia-20230912-0027.html\n- Hacé Cuentas: https://hacecuentas.com/glosario/tea\n\n#finanzaspersonales #tasas #educacionfinanciera #interescompuesto",
+    "archivos": [
+      "media/finanzas/2027-01-02-tna-tea/01.jpg",
+      "media/finanzas/2027-01-02-tna-tea/02.jpg",
+      "media/finanzas/2027-01-02-tna-tea/03.jpg",
+      "media/finanzas/2027-01-02-tna-tea/04.jpg",
+      "media/finanzas/2027-01-02-tna-tea/05.jpg",
+      "media/finanzas/2027-01-02-tna-tea/06.jpg",
+      "media/finanzas/2027-01-02-tna-tea/07.jpg"
+    ]
+  },
+  {
+    "id": "emprendimiento/2027-01-06-flujo-de-caja",
+    "cuenta": "emprendimiento",
+    "usuario": "escalinata.ar",
+    "tipo": "carrusel",
+    "sale": "2027-01-05T18:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": false,
+    "descripcion": "Tener ganancia y tener plata en la caja son dos cosas distintas.\n\n¿A cuántos días te pagan tus clientes?\n\nLos números son de ejemplo. No reemplaza a un contador.\n\nFuentes:\n- BBVA Argentina: https://www.bbva.com.ar/economia-para-tu-dia-a-dia/ef/pymes/que-es-un-flujo-de-caja.html\n- Chase: https://www.chase.com/business/knowledge-center/manage/cash-flow-vs-profit\n\n#emprender #flujodecaja #pymes #negocios",
+    "archivos": [
+      "media/emprendimiento/2027-01-06-flujo-de-caja/01.jpg",
+      "media/emprendimiento/2027-01-06-flujo-de-caja/02.jpg",
+      "media/emprendimiento/2027-01-06-flujo-de-caja/03.jpg",
+      "media/emprendimiento/2027-01-06-flujo-de-caja/04.jpg",
+      "media/emprendimiento/2027-01-06-flujo-de-caja/05.jpg",
+      "media/emprendimiento/2027-01-06-flujo-de-caja/06.jpg",
+      "media/emprendimiento/2027-01-06-flujo-de-caja/07.jpg"
     ]
   },
   {
@@ -374,6 +572,44 @@
     ]
   },
   {
+    "id": "finanzas/2027-01-06-primera-tarjeta-diners",
+    "cuenta": "finanzas",
+    "usuario": "platacontada",
+    "tipo": "carrusel",
+    "sale": "2027-01-06T12:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": false,
+    "descripcion": "La tarjeta Diners Club se estrenó en 1950. Cómo nació la idea tiene más de una versión.\n\n¿Conocías la historia de la billetera?\n\nContenido educativo. No es asesoramiento financiero.\n\nFuentes:\n- Wikipedia, Diners Club: https://en.wikipedia.org/wiki/Diners_Club_International\n- The Saturday Evening Post: https://www.saturdayeveningpost.com/2016/04/day-cash-died/\n\n#historia #tarjetadecredito #dinero #curiosidades",
+    "archivos": [
+      "media/finanzas/2027-01-06-primera-tarjeta-diners/01.jpg",
+      "media/finanzas/2027-01-06-primera-tarjeta-diners/02.jpg",
+      "media/finanzas/2027-01-06-primera-tarjeta-diners/03.jpg",
+      "media/finanzas/2027-01-06-primera-tarjeta-diners/04.jpg",
+      "media/finanzas/2027-01-06-primera-tarjeta-diners/05.jpg",
+      "media/finanzas/2027-01-06-primera-tarjeta-diners/06.jpg"
+    ]
+  },
+  {
+    "id": "emprendimiento/2027-01-05-ikea-patas-mesa",
+    "cuenta": "emprendimiento",
+    "usuario": "escalinata.ar",
+    "tipo": "carrusel",
+    "sale": "2027-01-06T18:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": false,
+    "descripcion": "La caja plana de IKEA no nació de un solo momento genial: fue una idea aplicada muchas veces.\n\n¿Qué le sacarías a tu producto para que sea más fácil de llevar?\n\nFuentes:\n- IKEA: https://www.ikea.com/ph/en/this-is-ikea/about-us/the-story-of-ikea-flatpacks-puba710ccb0/\n- Scandinavia Standard: https://www.scandinaviastandard.com/m-in-1956-an-ikea-employee-named-gillis-lundgren-was-trying-to-fit-a-table-into-his-car-after-a-catalogue-photo-shoot-and-it-wouldnt-go-in-so-he-removed-the-legs-laid-them-beside-the-2/\n\n#emprender #ikea #negocios #diseño",
+    "archivos": [
+      "media/emprendimiento/2027-01-05-ikea-patas-mesa/01.jpg",
+      "media/emprendimiento/2027-01-05-ikea-patas-mesa/02.jpg",
+      "media/emprendimiento/2027-01-05-ikea-patas-mesa/03.jpg",
+      "media/emprendimiento/2027-01-05-ikea-patas-mesa/04.jpg",
+      "media/emprendimiento/2027-01-05-ikea-patas-mesa/05.jpg",
+      "media/emprendimiento/2027-01-05-ikea-patas-mesa/06.jpg"
+    ]
+  },
+  {
     "id": "autos/c5-falcon-504",
     "cuenta": "autos",
     "usuario": "cajadecambiosar",
@@ -389,6 +625,25 @@
       "media/autos/c5-falcon-504/03.jpg",
       "media/autos/c5-falcon-504/04.jpg",
       "media/autos/c5-falcon-504/05.jpg"
+    ]
+  },
+  {
+    "id": "emprendimiento/2027-01-04-arcor-caramelos-arroyito",
+    "cuenta": "emprendimiento",
+    "usuario": "escalinata.ar",
+    "tipo": "carrusel",
+    "sale": "2027-01-07T18:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": false,
+    "descripcion": "Arcor empezó con caramelos en Arroyito y después apostó a abastecerse de lo que necesitaba.\n\n¿Qué insumo no le puede faltar a tu negocio?\n\nFuentes:\n- Arcor, nuestra historia: https://www.arcor.com/ar/nuestra-historia\n- Forbes Argentina: https://www.forbesargentina.com/editorial/la-historia-una-dulce-conquista-n1271\n- iProfesional, Fulvio Pagani: https://www.iprofesional.com/management/448798-todos-comimos-arcor-pero-pocos-saben-como-se-construyo-la-historia-de-fulvio-pagani\n- El Cronista: https://www.cronista.com/apertura/empresas/empezaron-con-una-panaderia-y-crearon-la-golosina-preferida-de-los-argentinos-hoy-exportan-a-120-paises\n\n#emprender #pymes #arcor #negocios",
+    "archivos": [
+      "media/emprendimiento/2027-01-04-arcor-caramelos-arroyito/01.jpg",
+      "media/emprendimiento/2027-01-04-arcor-caramelos-arroyito/02.jpg",
+      "media/emprendimiento/2027-01-04-arcor-caramelos-arroyito/03.jpg",
+      "media/emprendimiento/2027-01-04-arcor-caramelos-arroyito/04.jpg",
+      "media/emprendimiento/2027-01-04-arcor-caramelos-arroyito/05.jpg",
+      "media/emprendimiento/2027-01-04-arcor-caramelos-arroyito/06.jpg"
     ]
   },
   {

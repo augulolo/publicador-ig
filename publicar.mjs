@@ -79,6 +79,12 @@ if (REAL && !CONFIG.activo) {
   console.log("El publicador está apagado (config.json, activo: false)");
   process.exit(0);
 }
+// GitHub puede demorar horas una corrida: fuera de 9:00 a 23:00 (Argentina, UTC-3) no sale nada.
+const horaArgentina = (ahora.getUTCHours() + 21) % 24;
+if (horaArgentina < 9 || horaArgentina >= 23) {
+  console.log("Fuera de horario: se publica de 9:00 a 23:00");
+  process.exit(0);
+}
 let fallas = 0;
 const cuentasUsadas = new Set();
 // Si hay atraso, deja al menos tres horas entre dos publicaciones de la misma cuenta.

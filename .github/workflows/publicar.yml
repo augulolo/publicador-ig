@@ -1,8 +1,10 @@
 name: Publicar en Instagram
 on:
   schedule:
-    # Horas UTC. Argentina es UTC-3: 9:00, 12:00, 18:00 y 19:00, con un segundo intento a la media hora.
-    - cron: "2,32 12,15,21,22 * * *"
+    # Cada 15 minutos de 9:00 a 23:00 de Argentina (UTC-3). Cada pieza sale recién a su hora:
+    # las corridas de más son porque GitHub demora o saltea algunas.
+    - cron: "3,18,33,48 12-23 * * *"
+    - cron: "3,18,33,48 0,1 * * *"
   workflow_dispatch:
 permissions:
   contents: write

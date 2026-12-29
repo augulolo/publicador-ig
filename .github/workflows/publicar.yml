@@ -1,9 +1,9 @@
 name: Publicar en Instagram
 on:
   schedule:
-    # Cada 15 minutos de 9:00 a 23:00 de Argentina (UTC-3). Cada pieza sale recién a su hora:
+    # Cada 15 minutos de 10:00 a 23:00 de Argentina (UTC-3). Los posts salen a las 10:00:
     # las corridas de más son porque GitHub demora o saltea algunas.
-    - cron: "3,18,33,48 12-23 * * *"
+    - cron: "3,18,33,48 13-23 * * *"
     - cron: "3,18,33,48 0,1 * * *"
   workflow_dispatch:
 permissions:

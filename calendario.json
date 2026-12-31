@@ -1,20 +1,20 @@
 [
   {
-    "id": "cafe/k1-bienvenida",
-    "cuenta": "cafe",
-    "usuario": "cafedeorigen.ar",
+    "id": "autos/c1-bienvenida",
+    "cuenta": "autos",
+    "usuario": "cajadecambiosar",
     "tipo": "carrusel",
     "sale": "2026-12-29T10:00:00-03:00",
     "vence": null,
     "etiquetaIA": false,
     "enEspera": false,
-    "descripcion": "Bienvenidos a Café de Origen. ☕\n\nEsta cuenta nace del amor por el café y de las ganas de aportar un granito a su cultura: orígenes, métodos, historia y mercado. Siempre con fuente.\n\n¿Cómo tomás el primero de la mañana?\n\n#cafe #cafedeespecialidad #amantesdelcafe",
+    "descripcion": "Bienvenidos a Caja de Cambios. 🚗\n\nEsta cuenta nace del gusto por los autos y de las ganas de aportar un granito de arena a su cultura. Cada día, un dato: historia argentina, mercado, curiosidades y récords. Y una sola regla: si no tiene fuente, no se publica.\n\n¿Cuál es el auto que más recordás? Te leemos en los comentarios.\n\n#autos #autosargentina #datosdeautos",
     "archivos": [
-      "media/cafe/k1-bienvenida/01.jpg",
-      "media/cafe/k1-bienvenida/02.jpg",
-      "media/cafe/k1-bienvenida/03.jpg",
-      "media/cafe/k1-bienvenida/04.jpg",
-      "media/cafe/k1-bienvenida/05.jpg"
+      "media/autos/c1-bienvenida/01.jpg",
+      "media/autos/c1-bienvenida/02.jpg",
+      "media/autos/c1-bienvenida/03.jpg",
+      "media/autos/c1-bienvenida/04.jpg",
+      "media/autos/c1-bienvenida/05.jpg"
     ]
   },
   {
@@ -54,39 +54,39 @@
     ]
   },
   {
-    "id": "autos/c1-bienvenida",
-    "cuenta": "autos",
-    "usuario": "cajadecambiosar",
+    "id": "cafe/k1-bienvenida",
+    "cuenta": "cafe",
+    "usuario": "cafedeorigen.ar",
     "tipo": "carrusel",
     "sale": "2026-12-29T10:00:00-03:00",
     "vence": null,
     "etiquetaIA": false,
     "enEspera": false,
-    "descripcion": "Bienvenidos a Caja de Cambios. 🚗\n\nEsta cuenta nace del gusto por los autos y de las ganas de aportar un granito de arena a su cultura. Cada día, un dato: historia argentina, mercado, curiosidades y récords. Y una sola regla: si no tiene fuente, no se publica.\n\n¿Cuál es el auto que más recordás? Te leemos en los comentarios.\n\n#autos #autosargentina #datosdeautos",
+    "descripcion": "Bienvenidos a Café de Origen. ☕\n\nEsta cuenta nace del amor por el café y de las ganas de aportar un granito a su cultura: orígenes, métodos, historia y mercado. Siempre con fuente.\n\n¿Cómo tomás el primero de la mañana?\n\n#cafe #cafedeespecialidad #amantesdelcafe",
     "archivos": [
-      "media/autos/c1-bienvenida/01.jpg",
-      "media/autos/c1-bienvenida/02.jpg",
-      "media/autos/c1-bienvenida/03.jpg",
-      "media/autos/c1-bienvenida/04.jpg",
-      "media/autos/c1-bienvenida/05.jpg"
+      "media/cafe/k1-bienvenida/01.jpg",
+      "media/cafe/k1-bienvenida/02.jpg",
+      "media/cafe/k1-bienvenida/03.jpg",
+      "media/cafe/k1-bienvenida/04.jpg",
+      "media/cafe/k1-bienvenida/05.jpg"
     ]
   },
   {
-    "id": "cafe/k2-dos-paises",
-    "cuenta": "cafe",
-    "usuario": "cafedeorigen.ar",
+    "id": "autos/c2-top10-2026",
+    "cuenta": "autos",
+    "usuario": "cajadecambiosar",
     "tipo": "carrusel",
     "sale": "2026-12-30T10:00:00-03:00",
-    "vence": null,
+    "vence": "2027-01-01T00:00:00-03:00",
     "etiquetaIA": false,
     "enEspera": false,
-    "descripcion": "Brasil y Vietnam producirían más de la mitad del café del mundo en la temporada 2026/27: 72,5 y 33,2 millones de bolsas sobre un total de 191,6.\n\nFijate en el paquete que tenés en casa: ¿de qué país es?\n\nFuentes:\n- USDA (diciembre de 2026), vía Daily Coffee News: https://dailycoffeenews.com/2026/12/17/global-coffee-market-outlook-record-production-persistent-risks/\n- Cosecha de Brasil, USDA vía Daily Coffee News: https://dailycoffeenews.com/2026/11/19/brazils-record-coffee-harvest-comes-with-quality-and-stock-concerns/\n- «Todos los demás» es una resta propia: 191,6 − 72,5 − 33,2 = 85,9.\n\n#cafe #brasil #vietnam #cafedeespecialidad",
+    "descripcion": "Los 10 0km más vendidos de la Argentina entre enero y noviembre de 2026. La Hilux lidera con 29.314 unidades y 5 de los 10 se fabrican en el país.\n\n¿Cuál te sorprendió?\n\nFuentes:\n- ACARA, vía La Nación (01/12/2026): https://www.lanacion.com.ar/autos/las-ventas-de-autos-mostraron-una-mejora-pero-el-ano-sigue-en-rojo-nid01122026/\n- El Destape (16/12/2026): https://www.eldestapeweb.com/motor/chau-2026-cuales-fueron-10-autos-vendidos-argentina-este-ano-20261216152755\n\nFotos (Wikimedia Commons, recortadas y editadas):\n- Hilux: Just a Man, CC BY 4.0\n- Cronos: Maxi-Napo-99, CC BY 4.0\n- CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.es\n\n#autos #autosargentina #0km #patentamientos",
     "archivos": [
-      "media/cafe/k2-dos-paises/01.jpg",
-      "media/cafe/k2-dos-paises/02.jpg",
-      "media/cafe/k2-dos-paises/03.jpg",
-      "media/cafe/k2-dos-paises/04.jpg",
-      "media/cafe/k2-dos-paises/05.jpg"
+      "media/autos/c2-top10-2026/01.jpg",
+      "media/autos/c2-top10-2026/02.jpg",
+      "media/autos/c2-top10-2026/03.jpg",
+      "media/autos/c2-top10-2026/04.jpg",
+      "media/autos/c2-top10-2026/05.jpg"
     ]
   },
   {
@@ -128,35 +128,35 @@
     ]
   },
   {
-    "id": "autos/c2-top10-2026",
-    "cuenta": "autos",
-    "usuario": "cajadecambiosar",
+    "id": "cafe/k2-dos-paises",
+    "cuenta": "cafe",
+    "usuario": "cafedeorigen.ar",
     "tipo": "carrusel",
     "sale": "2026-12-30T10:00:00-03:00",
-    "vence": "2027-01-01T00:00:00-03:00",
+    "vence": null,
     "etiquetaIA": false,
     "enEspera": false,
-    "descripcion": "Los 10 0km más vendidos de la Argentina entre enero y noviembre de 2026. La Hilux lidera con 29.314 unidades y 5 de los 10 se fabrican en el país.\n\n¿Cuál te sorprendió?\n\nFuentes:\n- ACARA, vía La Nación (01/12/2026): https://www.lanacion.com.ar/autos/las-ventas-de-autos-mostraron-una-mejora-pero-el-ano-sigue-en-rojo-nid01122026/\n- El Destape (16/12/2026): https://www.eldestapeweb.com/motor/chau-2026-cuales-fueron-10-autos-vendidos-argentina-este-ano-20261216152755\n\nFotos (Wikimedia Commons, recortadas y editadas):\n- Hilux: Just a Man, CC BY 4.0\n- Cronos: Maxi-Napo-99, CC BY 4.0\n- CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.es\n\n#autos #autosargentina #0km #patentamientos",
+    "descripcion": "Brasil y Vietnam producirían más de la mitad del café del mundo en la temporada 2026/27: 72,5 y 33,2 millones de bolsas sobre un total de 191,6.\n\nFijate en el paquete que tenés en casa: ¿de qué país es?\n\nFuentes:\n- USDA (diciembre de 2026), vía Daily Coffee News: https://dailycoffeenews.com/2026/12/17/global-coffee-market-outlook-record-production-persistent-risks/\n- Cosecha de Brasil, USDA vía Daily Coffee News: https://dailycoffeenews.com/2026/11/19/brazils-record-coffee-harvest-comes-with-quality-and-stock-concerns/\n- «Todos los demás» es una resta propia: 191,6 − 72,5 − 33,2 = 85,9.\n\n#cafe #brasil #vietnam #cafedeespecialidad",
     "archivos": [
-      "media/autos/c2-top10-2026/01.jpg",
-      "media/autos/c2-top10-2026/02.jpg",
-      "media/autos/c2-top10-2026/03.jpg",
-      "media/autos/c2-top10-2026/04.jpg",
-      "media/autos/c2-top10-2026/05.jpg"
+      "media/cafe/k2-dos-paises/01.jpg",
+      "media/cafe/k2-dos-paises/02.jpg",
+      "media/cafe/k2-dos-paises/03.jpg",
+      "media/cafe/k2-dos-paises/04.jpg",
+      "media/cafe/k2-dos-paises/05.jpg"
     ]
   },
   {
-    "id": "cafe/r1-cabras-y-moca",
-    "cuenta": "cafe",
-    "usuario": "cafedeorigen.ar",
+    "id": "autos/r3-hilux",
+    "cuenta": "autos",
+    "usuario": "cajadecambiosar",
     "tipo": "reel",
     "sale": "2026-12-31T10:00:00-03:00",
-    "vence": null,
+    "vence": "2027-01-01T00:00:00-03:00",
     "etiquetaIA": true,
     "enEspera": false,
-    "descripcion": "La historia de las cabras de Kaldi es una leyenda: no hay pruebas. Lo que sí se sabe es que la planta viene de Etiopía, que la bebida nació en Yemen y que durante mucho tiempo salió al mundo por un solo puerto: Moca.\n\n¿Conocías de dónde viene el nombre?\n\nFuentes: El Independiente, Perfect Daily Grind y Wikipedia.\nFotos: A. Davey, Shaun D. Metcalfe, spurekar y Ai@ce (CC BY 2.0, Flickr), Plant pests and diseases (CC0) y dominio público (Wikimedia Commons). Mapa: Natural Earth.\n\n#cafe #historiadelcafe #cafedeespecialidad",
+    "descripcion": "El vehículo más vendido de la Argentina en 2026 no fue un auto.\n\nFuentes:\n- ACARA, vía La Nación (01/12/2026): https://www.lanacion.com.ar/autos/las-ventas-de-autos-mostraron-una-mejora-pero-el-ano-sigue-en-rojo-nid01122026/\n- Autotest: https://autotest.com.ar/noticias/toyota-hilux-volvio-a-liderar-y-fiat-cronos-ocupo-el-segundo-lugar-los-10-autos-mas-vendidos-de-noviembre/\n- El Economista: https://eleconomista.com.ar/autos/en-noviembre-patentamientos-0-km-crecieron-mas-9-n100060\n- Ámbito (Hilux de Zárate): https://www.ambito.com/autos/modelos-nacionales-resisten-el-avance-los-importados-y-dominan-el-ranking-ventas-n6254578\n\nImágenes (Wikimedia Commons, recortadas y editadas):\n- Maxi-Napo-99, Just a Man y DestinationFearFan, CC BY 4.0\n- Captainmorlypogi1959 y Aethonatic, CC0\n- CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.es\n- La primera imagen se generó con IA\n\n#hilux #toyota #autosargentina",
     "archivos": [
-      "media/cafe/r1-cabras-y-moca/reel.mp4"
+      "media/autos/r3-hilux/reel.mp4"
     ]
   },
   {
@@ -188,36 +188,34 @@
     ]
   },
   {
-    "id": "autos/r3-hilux",
-    "cuenta": "autos",
-    "usuario": "cajadecambiosar",
+    "id": "cafe/r1-cabras-y-moca",
+    "cuenta": "cafe",
+    "usuario": "cafedeorigen.ar",
     "tipo": "reel",
     "sale": "2026-12-31T10:00:00-03:00",
-    "vence": "2027-01-01T00:00:00-03:00",
+    "vence": null,
     "etiquetaIA": true,
     "enEspera": false,
-    "descripcion": "El vehículo más vendido de la Argentina en 2026 no fue un auto.\n\nFuentes:\n- ACARA, vía La Nación (01/12/2026): https://www.lanacion.com.ar/autos/las-ventas-de-autos-mostraron-una-mejora-pero-el-ano-sigue-en-rojo-nid01122026/\n- Autotest: https://autotest.com.ar/noticias/toyota-hilux-volvio-a-liderar-y-fiat-cronos-ocupo-el-segundo-lugar-los-10-autos-mas-vendidos-de-noviembre/\n- El Economista: https://eleconomista.com.ar/autos/en-noviembre-patentamientos-0-km-crecieron-mas-9-n100060\n- Ámbito (Hilux de Zárate): https://www.ambito.com/autos/modelos-nacionales-resisten-el-avance-los-importados-y-dominan-el-ranking-ventas-n6254578\n\nImágenes (Wikimedia Commons, recortadas y editadas):\n- Maxi-Napo-99, Just a Man y DestinationFearFan, CC BY 4.0\n- Captainmorlypogi1959 y Aethonatic, CC0\n- CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.es\n- La primera imagen se generó con IA\n\n#hilux #toyota #autosargentina",
+    "descripcion": "La historia de las cabras de Kaldi es una leyenda: no hay pruebas. Lo que sí se sabe es que la planta viene de Etiopía, que la bebida nació en Yemen y que durante mucho tiempo salió al mundo por un solo puerto: Moca.\n\n¿Conocías de dónde viene el nombre?\n\nFuentes: El Independiente, Perfect Daily Grind y Wikipedia.\nFotos: A. Davey, Shaun D. Metcalfe, spurekar y Ai@ce (CC BY 2.0, Flickr), Plant pests and diseases (CC0) y dominio público (Wikimedia Commons). Mapa: Natural Earth.\n\n#cafe #historiadelcafe #cafedeespecialidad",
     "archivos": [
-      "media/autos/r3-hilux/reel.mp4"
+      "media/cafe/r1-cabras-y-moca/reel.mp4"
     ]
   },
   {
-    "id": "cafe/k3-cuanto-cafe",
-    "cuenta": "cafe",
-    "usuario": "cafedeorigen.ar",
+    "id": "autos/c4-marcas-2026",
+    "cuenta": "autos",
+    "usuario": "cajadecambiosar",
     "tipo": "carrusel",
     "sale": "2027-01-01T10:00:00-03:00",
-    "vence": null,
+    "vence": "2027-01-02T00:00:00-03:00",
     "etiquetaIA": false,
     "enEspera": false,
-    "descripcion": "Para café de filtro, la referencia es 55 gramos por litro de agua, entre 90 y 96 °C. Si preparás una o dos tazas y te queda flojo, probá con 7 gramos cada 100 ml.\n\nGuardalo para tu próximo café. ☕\n\nFuentes:\n- Medida de la SCA y sugerencia de 7 g cada 100 ml, CoffeeGeek: https://coffeegeek.com/blog/techniques/one-to-fourteen/\n- Temperatura, BUNN: https://resource.bunn.com/library/pdf/Coffee%20Basics_Family%20Brochure.pdf\n- Los gramos para 250 y 500 ml son una cuenta propia, redondeada.\n\n#cafe #cafedefiltro #baristaencasa #cafedeespecialidad",
+    "descripcion": "Toyota, Volkswagen y Fiat: el podio de marcas de 2026 hasta noviembre. Y BYD ya es novena.\n\nFuentes:\n- ACARA, vía El Economista (01/12/2026): https://eleconomista.com.ar/autos/en-noviembre-patentamientos-0-km-crecieron-mas-9-n100060\n- News Digitales (02/12/2026): https://www.newsdigitales.com/economia/351541-respiro-en-el-mercado-automotor-mas-patentamientos-en-noviembre-pero-2026-cierra-en-baja/\n\nFotos (Wikimedia Commons, recortadas y editadas):\n- Fiat: Just a Man, CC BY 4.0\n- CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.es\n\n#autos #autosargentina #mercadoautomotor",
     "archivos": [
-      "media/cafe/k3-cuanto-cafe/01.jpg",
-      "media/cafe/k3-cuanto-cafe/02.jpg",
-      "media/cafe/k3-cuanto-cafe/03.jpg",
-      "media/cafe/k3-cuanto-cafe/04.jpg",
-      "media/cafe/k3-cuanto-cafe/05.jpg",
-      "media/cafe/k3-cuanto-cafe/06.jpg"
+      "media/autos/c4-marcas-2026/01.jpg",
+      "media/autos/c4-marcas-2026/02.jpg",
+      "media/autos/c4-marcas-2026/03.jpg",
+      "media/autos/c4-marcas-2026/04.jpg"
     ]
   },
   {
@@ -258,20 +256,36 @@
     ]
   },
   {
-    "id": "autos/c4-marcas-2026",
-    "cuenta": "autos",
-    "usuario": "cajadecambiosar",
+    "id": "cafe/k3-cuanto-cafe",
+    "cuenta": "cafe",
+    "usuario": "cafedeorigen.ar",
     "tipo": "carrusel",
     "sale": "2027-01-01T10:00:00-03:00",
-    "vence": "2027-01-02T00:00:00-03:00",
+    "vence": null,
     "etiquetaIA": false,
     "enEspera": false,
-    "descripcion": "Toyota, Volkswagen y Fiat: el podio de marcas de 2026 hasta noviembre. Y BYD ya es novena.\n\nFuentes:\n- ACARA, vía El Economista (01/12/2026): https://eleconomista.com.ar/autos/en-noviembre-patentamientos-0-km-crecieron-mas-9-n100060\n- News Digitales (02/12/2026): https://www.newsdigitales.com/economia/351541-respiro-en-el-mercado-automotor-mas-patentamientos-en-noviembre-pero-2026-cierra-en-baja/\n\nFotos (Wikimedia Commons, recortadas y editadas):\n- Fiat: Just a Man, CC BY 4.0\n- CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.es\n\n#autos #autosargentina #mercadoautomotor",
+    "descripcion": "Para café de filtro, la referencia es 55 gramos por litro de agua, entre 90 y 96 °C. Si preparás una o dos tazas y te queda flojo, probá con 7 gramos cada 100 ml.\n\nGuardalo para tu próximo café. ☕\n\nFuentes:\n- Medida de la SCA y sugerencia de 7 g cada 100 ml, CoffeeGeek: https://coffeegeek.com/blog/techniques/one-to-fourteen/\n- Temperatura, BUNN: https://resource.bunn.com/library/pdf/Coffee%20Basics_Family%20Brochure.pdf\n- Los gramos para 250 y 500 ml son una cuenta propia, redondeada.\n\n#cafe #cafedefiltro #baristaencasa #cafedeespecialidad",
     "archivos": [
-      "media/autos/c4-marcas-2026/01.jpg",
-      "media/autos/c4-marcas-2026/02.jpg",
-      "media/autos/c4-marcas-2026/03.jpg",
-      "media/autos/c4-marcas-2026/04.jpg"
+      "media/cafe/k3-cuanto-cafe/01.jpg",
+      "media/cafe/k3-cuanto-cafe/02.jpg",
+      "media/cafe/k3-cuanto-cafe/03.jpg",
+      "media/cafe/k3-cuanto-cafe/04.jpg",
+      "media/cafe/k3-cuanto-cafe/05.jpg",
+      "media/cafe/k3-cuanto-cafe/06.jpg"
+    ]
+  },
+  {
+    "id": "autos/r1-torino",
+    "cuenta": "autos",
+    "usuario": "cajadecambiosar",
+    "tipo": "reel",
+    "sale": "2027-01-02T10:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": true,
+    "enEspera": false,
+    "descripcion": "Agosto de 1969: tres Torino argentinos en las 84 horas de Nürburgring. Uno dio más vueltas que nadie… y terminó cuarto.\n\nFuentes:\n- La Nación: https://www.lanacion.com.ar/autos/al-volante/y-le-torino-hizo-historia-nid628746\n- Jalopnik: https://jalopnik.com/5827242/when-argentina-ruled-the-nurburgring\n- El Gráfico: https://www.elgrafico.com.ar/articulo/1088/4862/84-horas-en-n%C3%BCrburgring-la-otra-hazania-de-fangio\n\nImágenes (Wikimedia Commons, recortadas y editadas):\n- Just a Man, CC BY 4.0\n- Raúl Quadri, Panini, Ricardo Alfieri y autores desconocidos, dominio público\n- La foto de pista es de Buenos Aires, 1967\n- CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.es\n- Algunas imágenes de ambiente se generaron con IA\n\n#torino #nurburgring #fangio #autosargentina",
+    "archivos": [
+      "media/autos/r1-torino/reel.mp4"
     ]
   },
   {
@@ -328,17 +342,23 @@
     ]
   },
   {
-    "id": "autos/r1-torino",
+    "id": "autos/c3-nombres",
     "cuenta": "autos",
     "usuario": "cajadecambiosar",
-    "tipo": "reel",
-    "sale": "2027-01-02T10:00:00-03:00",
+    "tipo": "carrusel",
+    "sale": "2027-01-03T10:00:00-03:00",
     "vence": null,
-    "etiquetaIA": true,
+    "etiquetaIA": false,
     "enEspera": false,
-    "descripcion": "Agosto de 1969: tres Torino argentinos en las 84 horas de Nürburgring. Uno dio más vueltas que nadie… y terminó cuarto.\n\nFuentes:\n- La Nación: https://www.lanacion.com.ar/autos/al-volante/y-le-torino-hizo-historia-nid628746\n- Jalopnik: https://jalopnik.com/5827242/when-argentina-ruled-the-nurburgring\n- El Gráfico: https://www.elgrafico.com.ar/articulo/1088/4862/84-horas-en-n%C3%BCrburgring-la-otra-hazania-de-fangio\n\nImágenes (Wikimedia Commons, recortadas y editadas):\n- Just a Man, CC BY 4.0\n- Raúl Quadri, Panini, Ricardo Alfieri y autores desconocidos, dominio público\n- La foto de pista es de Buenos Aires, 1967\n- CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.es\n- Algunas imágenes de ambiente se generaron con IA\n\n#torino #nurburgring #fangio #autosargentina",
+    "descripcion": "Audi, Volkswagen, FIAT, Mazda y Subaru: ¿de dónde salen sus nombres? Guardalo para la próxima charla de autos.\n\nFuentes:\n- Audi MediaCenter: https://audi-mediacenter.com/en/audi-307\n- Motorpasión (Audi): https://www.motorpasion.com/audi/cuatro-aros-audi-no-hablan-traccion-quattro-nacieron-fusion-sobrevivieron-a-guerra-explican-historia-marca\n- MoneyWeek (Volkswagen): https://moneyweek.com/392901/28-may-1937-the-volkswagen-car-company-is-formed\n- Marketing Directo (Volkswagen): https://www.marketingdirecto.com/imprescindibles/historia-marcas/imperio-volkswagen-por-que-es-marcas-influyentes-motor\n- Fiat: https://en.wikipedia.com/wiki/Fiat\n- Mazda (oficial): https://www.mazda.com/en/innovation/mazda-stories/mazda/behind/\n- Subaru (oficial): https://media.subaru.com/pressrelease/333/1/origin-subaru\n\n#autos #curiosidades #marcasdeautos",
     "archivos": [
-      "media/autos/r1-torino/reel.mp4"
+      "media/autos/c3-nombres/01.jpg",
+      "media/autos/c3-nombres/02.jpg",
+      "media/autos/c3-nombres/03.jpg",
+      "media/autos/c3-nombres/04.jpg",
+      "media/autos/c3-nombres/05.jpg",
+      "media/autos/c3-nombres/06.jpg",
+      "media/autos/c3-nombres/07.jpg"
     ]
   },
   {
@@ -400,42 +420,17 @@
     ]
   },
   {
-    "id": "autos/c3-nombres",
+    "id": "autos/r2-falcon",
     "cuenta": "autos",
     "usuario": "cajadecambiosar",
-    "tipo": "carrusel",
-    "sale": "2027-01-03T10:00:00-03:00",
-    "vence": null,
-    "etiquetaIA": false,
-    "enEspera": false,
-    "descripcion": "Audi, Volkswagen, FIAT, Mazda y Subaru: ¿de dónde salen sus nombres? Guardalo para la próxima charla de autos.\n\nFuentes:\n- Audi MediaCenter: https://audi-mediacenter.com/en/audi-307\n- Motorpasión (Audi): https://www.motorpasion.com/audi/cuatro-aros-audi-no-hablan-traccion-quattro-nacieron-fusion-sobrevivieron-a-guerra-explican-historia-marca\n- MoneyWeek (Volkswagen): https://moneyweek.com/392901/28-may-1937-the-volkswagen-car-company-is-formed\n- Marketing Directo (Volkswagen): https://www.marketingdirecto.com/imprescindibles/historia-marcas/imperio-volkswagen-por-que-es-marcas-influyentes-motor\n- Fiat: https://en.wikipedia.com/wiki/Fiat\n- Mazda (oficial): https://www.mazda.com/en/innovation/mazda-stories/mazda/behind/\n- Subaru (oficial): https://media.subaru.com/pressrelease/333/1/origin-subaru\n\n#autos #curiosidades #marcasdeautos",
-    "archivos": [
-      "media/autos/c3-nombres/01.jpg",
-      "media/autos/c3-nombres/02.jpg",
-      "media/autos/c3-nombres/03.jpg",
-      "media/autos/c3-nombres/04.jpg",
-      "media/autos/c3-nombres/05.jpg",
-      "media/autos/c3-nombres/06.jpg",
-      "media/autos/c3-nombres/07.jpg"
-    ]
-  },
-  {
-    "id": "cafe/2027-01-06-cafe-patrimonio-unesco",
-    "cuenta": "cafe",
-    "usuario": "cafedeorigen.ar",
-    "tipo": "carrusel",
+    "tipo": "reel",
     "sale": "2027-01-04T10:00:00-03:00",
     "vence": null,
-    "etiquetaIA": false,
+    "etiquetaIA": true,
     "enEspera": false,
-    "descripcion": "El café turco y el café árabe figuran en la lista de patrimonio cultural inmaterial de la UNESCO, por las costumbres que los rodean.\n\n¿Qué ritual tenés vos con el café?\n\nFuentes:\n- UNESCO, café turco: https://ich.unesco.org/en/RL/turkish-coffee-culture-and-tradition-00645\n- Wikipedia (turco), Türk kahvesi: https://tr.wikipedia.org/wiki/T%C3%BCrk_kahvesi\n- UNESCO, café árabe: https://ich.unesco.org/en/RL/arabic-coffee-a-symbol-of-generosity-01074\n- Wikipedia, Arabic coffee: https://en.wikipedia.org/wiki/Arabic_coffee\n- UNESCO, qué es el patrimonio inmaterial: https://ich.unesco.org/en/what-is-intangible-heritage-00003\n\n#cafe #unesco #culturacafetera #cafeturco",
+    "descripcion": "Lo iban a fabricar unos pocos años. Duró casi tres décadas.\n\nFuentes:\n- Ford Falcon (Argentina), Wikipedia: https://en.wikipedia.org/wiki/Ford_Falcon_(Argentina)\n- iProfesional: https://www.iprofesional.com/autos/354847-ford-falcon-esplandor-al-ocaso-auto-argentino\n- iProfesional: https://www.iprofesional.com/autos/322700-ford-falcon-a-61-anos-del-nacimiento-de-un-auto-inolvidable\n- Autotest: https://autotest.com.ar/noticias/ford-falcon-60-anos-mercado-mito-argentino/\n- Parabrisas: https://parabrisas.perfil.com/noticias/historia/ford-falcon-verde-dictadura-militar-argentina-patrullero-fuerzas-armadas.phtml\n\nImágenes (Wikimedia Commons, recortadas y editadas):\n- Just a Man y Maxi-Napo-99, CC BY 4.0\n- Beatrice Murch y alefot (Flickr), CC BY 2.0\n- Ford Motor Argentina y autores desconocidos, dominio público\n- CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.es\n- CC BY 2.0: https://creativecommons.org/licenses/by/2.0/deed.es\n\n#falcon #ford #autosclasicos #autosargentina",
     "archivos": [
-      "media/cafe/2027-01-06-cafe-patrimonio-unesco/01.jpg",
-      "media/cafe/2027-01-06-cafe-patrimonio-unesco/02.jpg",
-      "media/cafe/2027-01-06-cafe-patrimonio-unesco/03.jpg",
-      "media/cafe/2027-01-06-cafe-patrimonio-unesco/04.jpg",
-      "media/cafe/2027-01-06-cafe-patrimonio-unesco/05.jpg",
-      "media/cafe/2027-01-06-cafe-patrimonio-unesco/06.jpg"
+      "media/autos/r2-falcon/reel.mp4"
     ]
   },
   {
@@ -479,38 +474,40 @@
     ]
   },
   {
-    "id": "autos/r2-falcon",
-    "cuenta": "autos",
-    "usuario": "cajadecambiosar",
-    "tipo": "reel",
+    "id": "cafe/2027-01-06-cafe-patrimonio-unesco",
+    "cuenta": "cafe",
+    "usuario": "cafedeorigen.ar",
+    "tipo": "carrusel",
     "sale": "2027-01-04T10:00:00-03:00",
     "vence": null,
-    "etiquetaIA": true,
+    "etiquetaIA": false,
     "enEspera": false,
-    "descripcion": "Lo iban a fabricar unos pocos años. Duró casi tres décadas.\n\nFuentes:\n- Ford Falcon (Argentina), Wikipedia: https://en.wikipedia.org/wiki/Ford_Falcon_(Argentina)\n- iProfesional: https://www.iprofesional.com/autos/354847-ford-falcon-esplandor-al-ocaso-auto-argentino\n- iProfesional: https://www.iprofesional.com/autos/322700-ford-falcon-a-61-anos-del-nacimiento-de-un-auto-inolvidable\n- Autotest: https://autotest.com.ar/noticias/ford-falcon-60-anos-mercado-mito-argentino/\n- Parabrisas: https://parabrisas.perfil.com/noticias/historia/ford-falcon-verde-dictadura-militar-argentina-patrullero-fuerzas-armadas.phtml\n\nImágenes (Wikimedia Commons, recortadas y editadas):\n- Just a Man y Maxi-Napo-99, CC BY 4.0\n- Beatrice Murch y alefot (Flickr), CC BY 2.0\n- Ford Motor Argentina y autores desconocidos, dominio público\n- CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.es\n- CC BY 2.0: https://creativecommons.org/licenses/by/2.0/deed.es\n\n#falcon #ford #autosclasicos #autosargentina",
+    "descripcion": "El café turco y el café árabe figuran en la lista de patrimonio cultural inmaterial de la UNESCO, por las costumbres que los rodean.\n\n¿Qué ritual tenés vos con el café?\n\nFuentes:\n- UNESCO, café turco: https://ich.unesco.org/en/RL/turkish-coffee-culture-and-tradition-00645\n- Wikipedia (turco), Türk kahvesi: https://tr.wikipedia.org/wiki/T%C3%BCrk_kahvesi\n- UNESCO, café árabe: https://ich.unesco.org/en/RL/arabic-coffee-a-symbol-of-generosity-01074\n- Wikipedia, Arabic coffee: https://en.wikipedia.org/wiki/Arabic_coffee\n- UNESCO, qué es el patrimonio inmaterial: https://ich.unesco.org/en/what-is-intangible-heritage-00003\n\n#cafe #unesco #culturacafetera #cafeturco",
     "archivos": [
-      "media/autos/r2-falcon/reel.mp4"
+      "media/cafe/2027-01-06-cafe-patrimonio-unesco/01.jpg",
+      "media/cafe/2027-01-06-cafe-patrimonio-unesco/02.jpg",
+      "media/cafe/2027-01-06-cafe-patrimonio-unesco/03.jpg",
+      "media/cafe/2027-01-06-cafe-patrimonio-unesco/04.jpg",
+      "media/cafe/2027-01-06-cafe-patrimonio-unesco/05.jpg",
+      "media/cafe/2027-01-06-cafe-patrimonio-unesco/06.jpg"
     ]
   },
   {
-    "id": "cafe/2027-01-07-lavado-natural-honey",
-    "cuenta": "cafe",
-    "usuario": "cafedeorigen.ar",
+    "id": "autos/c6-corolla",
+    "cuenta": "autos",
+    "usuario": "cajadecambiosar",
     "tipo": "carrusel",
     "sale": "2027-01-05T10:00:00-03:00",
     "vence": null,
     "etiquetaIA": false,
     "enEspera": false,
-    "descripcion": "Lavado, natural y honey son formas de sacar y secar el grano después de la cosecha.\n\n¿Qué dice la bolsa que tenés abierta?\n\nFuentes:\n- National Coffee Association: https://www.ncausa.org/About-Coffee/10-Steps-from-Seed-to-Cup\n- Counter Culture Coffee: https://counterculturecoffee.com/blogs/counter-culture-coffee/coffee-basics-honey-processing-2\n- Perfect Daily Grind: https://perfectdailygrind.com/2016/07/washed-natural-honey-coffee-processing-101/\n\n#cafe #cafedeespecialidad #origen #granosdecafe",
+    "descripcion": "El auto más vendido de la historia es japonés y suma más de 50 millones de unidades.\n\nFuentes:\n- Toyota Pressroom (26/08/2021): https://pressroom.toyota.com/?p=67300\n- Motor1: https://es.motor1.com/news/526448/toyota-corolla-50millones-ventas-matriculaciones/\n- Motorpasión: https://www.motorpasion.com/toyota/se-vende-toyota-corolla-cada-28-segundos-mundo-van-50-millones-unidades-vendidas-1966\n\n#toyota #corolla #récords #autos",
     "archivos": [
-      "media/cafe/2027-01-07-lavado-natural-honey/01.jpg",
-      "media/cafe/2027-01-07-lavado-natural-honey/02.jpg",
-      "media/cafe/2027-01-07-lavado-natural-honey/03.jpg",
-      "media/cafe/2027-01-07-lavado-natural-honey/04.jpg",
-      "media/cafe/2027-01-07-lavado-natural-honey/05.jpg",
-      "media/cafe/2027-01-07-lavado-natural-honey/06.jpg",
-      "media/cafe/2027-01-07-lavado-natural-honey/07.jpg",
-      "media/cafe/2027-01-07-lavado-natural-honey/08.jpg"
+      "media/autos/c6-corolla/01.jpg",
+      "media/autos/c6-corolla/02.jpg",
+      "media/autos/c6-corolla/03.jpg",
+      "media/autos/c6-corolla/04.jpg",
+      "media/autos/c6-corolla/05.jpg"
     ]
   },
   {
@@ -554,40 +551,42 @@
     ]
   },
   {
-    "id": "autos/c6-corolla",
-    "cuenta": "autos",
-    "usuario": "cajadecambiosar",
+    "id": "cafe/2027-01-07-lavado-natural-honey",
+    "cuenta": "cafe",
+    "usuario": "cafedeorigen.ar",
     "tipo": "carrusel",
     "sale": "2027-01-05T10:00:00-03:00",
     "vence": null,
     "etiquetaIA": false,
     "enEspera": false,
-    "descripcion": "El auto más vendido de la historia es japonés y suma más de 50 millones de unidades.\n\nFuentes:\n- Toyota Pressroom (26/08/2021): https://pressroom.toyota.com/?p=67300\n- Motor1: https://es.motor1.com/news/526448/toyota-corolla-50millones-ventas-matriculaciones/\n- Motorpasión: https://www.motorpasion.com/toyota/se-vende-toyota-corolla-cada-28-segundos-mundo-van-50-millones-unidades-vendidas-1966\n\n#toyota #corolla #récords #autos",
+    "descripcion": "Lavado, natural y honey son formas de sacar y secar el grano después de la cosecha.\n\n¿Qué dice la bolsa que tenés abierta?\n\nFuentes:\n- National Coffee Association: https://www.ncausa.org/About-Coffee/10-Steps-from-Seed-to-Cup\n- Counter Culture Coffee: https://counterculturecoffee.com/blogs/counter-culture-coffee/coffee-basics-honey-processing-2\n- Perfect Daily Grind: https://perfectdailygrind.com/2016/07/washed-natural-honey-coffee-processing-101/\n\n#cafe #cafedeespecialidad #origen #granosdecafe",
     "archivos": [
-      "media/autos/c6-corolla/01.jpg",
-      "media/autos/c6-corolla/02.jpg",
-      "media/autos/c6-corolla/03.jpg",
-      "media/autos/c6-corolla/04.jpg",
-      "media/autos/c6-corolla/05.jpg"
+      "media/cafe/2027-01-07-lavado-natural-honey/01.jpg",
+      "media/cafe/2027-01-07-lavado-natural-honey/02.jpg",
+      "media/cafe/2027-01-07-lavado-natural-honey/03.jpg",
+      "media/cafe/2027-01-07-lavado-natural-honey/04.jpg",
+      "media/cafe/2027-01-07-lavado-natural-honey/05.jpg",
+      "media/cafe/2027-01-07-lavado-natural-honey/06.jpg",
+      "media/cafe/2027-01-07-lavado-natural-honey/07.jpg",
+      "media/cafe/2027-01-07-lavado-natural-honey/08.jpg"
     ]
   },
   {
-    "id": "cafe/2027-01-05-melitta-filtro-carrusel",
-    "cuenta": "cafe",
-    "usuario": "cafedeorigen.ar",
+    "id": "autos/c5-falcon-504",
+    "cuenta": "autos",
+    "usuario": "cajadecambiosar",
     "tipo": "carrusel",
     "sale": "2027-01-06T10:00:00-03:00",
     "vence": null,
     "etiquetaIA": false,
     "enEspera": false,
-    "descripcion": "Un recipiente agujereado y una hoja de papel secante: así empezó el filtro de Melitta Bentz.\n\n¿Vos con qué preparás el café de todos los días?\n\nFotos: vistas de Dresde de hacia 1895, publicadas por trialsanderrors en Flickr: «Altstadt, Dresden, seen from the Ministry of War» (https://www.flickr.com/photos/76204898@N00/3428161483) y «The Carola Bridge, Altstadt, Dresden» (https://www.flickr.com/photos/76204898@N00/3428975482), con licencia CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), recortadas y con el color ajustado. El resto, de Pexels.\n\nFuentes:\n- Oficina Alemana de Patentes y Marcas, lámina sobre el filtro: https://www.dpma.de/fileadmin/user_upload/Dokumente/Entdecken/Postergalerie/14_kaffeefilter.pdf\n- Wikipedia, Melitta Bentz: https://en.wikipedia.org/wiki/Melitta_Bentz\n- Wikipedia, empresa Melitta: https://en.wikipedia.org/wiki/Melitta\n\n#cafe #cafefiltrado #melitta #historiadelcafe",
+    "descripcion": "Falcon o 504: dos íconos fabricados en la Argentina durante décadas. La diferencia final fue de 2.484 unidades. ¿De qué lado estás?\n\nFuentes:\n- Parabrisas: https://parabrisas.perfil.com/noticias/novedades/ford-falcon-peugeot-504-unidades-produccion-argentina-nacional.phtml\n- Ford Falcon (Argentina), Wikipedia: https://en.wikipedia.org/wiki/Ford_Falcon_(Argentina)\n\nFotos (Wikimedia Commons, recortadas y editadas):\n- Falcon rojo: Maxi-Napo-99, CC BY 4.0\n- Falcon claro: Just a Man, CC BY 4.0\n- Planta: autor desconocido, dominio público\n- CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.es\n\n#falcon #peugeot504 #autosclasicos #autosargentina",
     "archivos": [
-      "media/cafe/2027-01-05-melitta-filtro-carrusel/01.jpg",
-      "media/cafe/2027-01-05-melitta-filtro-carrusel/02.jpg",
-      "media/cafe/2027-01-05-melitta-filtro-carrusel/03.jpg",
-      "media/cafe/2027-01-05-melitta-filtro-carrusel/04.jpg",
-      "media/cafe/2027-01-05-melitta-filtro-carrusel/05.jpg",
-      "media/cafe/2027-01-05-melitta-filtro-carrusel/06.jpg"
+      "media/autos/c5-falcon-504/01.jpg",
+      "media/autos/c5-falcon-504/02.jpg",
+      "media/autos/c5-falcon-504/03.jpg",
+      "media/autos/c5-falcon-504/04.jpg",
+      "media/autos/c5-falcon-504/05.jpg"
     ]
   },
   {
@@ -629,41 +628,61 @@
     ]
   },
   {
-    "id": "autos/c5-falcon-504",
-    "cuenta": "autos",
-    "usuario": "cajadecambiosar",
+    "id": "cafe/2027-01-05-melitta-filtro-carrusel",
+    "cuenta": "cafe",
+    "usuario": "cafedeorigen.ar",
     "tipo": "carrusel",
     "sale": "2027-01-06T10:00:00-03:00",
     "vence": null,
     "etiquetaIA": false,
     "enEspera": false,
-    "descripcion": "Falcon o 504: dos íconos fabricados en la Argentina durante décadas. La diferencia final fue de 2.484 unidades. ¿De qué lado estás?\n\nFuentes:\n- Parabrisas: https://parabrisas.perfil.com/noticias/novedades/ford-falcon-peugeot-504-unidades-produccion-argentina-nacional.phtml\n- Ford Falcon (Argentina), Wikipedia: https://en.wikipedia.org/wiki/Ford_Falcon_(Argentina)\n\nFotos (Wikimedia Commons, recortadas y editadas):\n- Falcon rojo: Maxi-Napo-99, CC BY 4.0\n- Falcon claro: Just a Man, CC BY 4.0\n- Planta: autor desconocido, dominio público\n- CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.es\n\n#falcon #peugeot504 #autosclasicos #autosargentina",
+    "descripcion": "Un recipiente agujereado y una hoja de papel secante: así empezó el filtro de Melitta Bentz.\n\n¿Vos con qué preparás el café de todos los días?\n\nFotos: vistas de Dresde de hacia 1895, publicadas por trialsanderrors en Flickr: «Altstadt, Dresden, seen from the Ministry of War» (https://www.flickr.com/photos/76204898@N00/3428161483) y «The Carola Bridge, Altstadt, Dresden» (https://www.flickr.com/photos/76204898@N00/3428975482), con licencia CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), recortadas y con el color ajustado. El resto, de Pexels.\n\nFuentes:\n- Oficina Alemana de Patentes y Marcas, lámina sobre el filtro: https://www.dpma.de/fileadmin/user_upload/Dokumente/Entdecken/Postergalerie/14_kaffeefilter.pdf\n- Wikipedia, Melitta Bentz: https://en.wikipedia.org/wiki/Melitta_Bentz\n- Wikipedia, empresa Melitta: https://en.wikipedia.org/wiki/Melitta\n\n#cafe #cafefiltrado #melitta #historiadelcafe",
     "archivos": [
-      "media/autos/c5-falcon-504/01.jpg",
-      "media/autos/c5-falcon-504/02.jpg",
-      "media/autos/c5-falcon-504/03.jpg",
-      "media/autos/c5-falcon-504/04.jpg",
-      "media/autos/c5-falcon-504/05.jpg"
+      "media/cafe/2027-01-05-melitta-filtro-carrusel/01.jpg",
+      "media/cafe/2027-01-05-melitta-filtro-carrusel/02.jpg",
+      "media/cafe/2027-01-05-melitta-filtro-carrusel/03.jpg",
+      "media/cafe/2027-01-05-melitta-filtro-carrusel/04.jpg",
+      "media/cafe/2027-01-05-melitta-filtro-carrusel/05.jpg",
+      "media/cafe/2027-01-05-melitta-filtro-carrusel/06.jpg"
     ]
   },
   {
-    "id": "cafe/2027-01-06-moka-ocho-lados",
-    "cuenta": "cafe",
-    "usuario": "cafedeorigen.ar",
+    "id": "autos/2027-01-04-anasagasti-primer-auto",
+    "cuenta": "autos",
+    "usuario": "cajadecambiosar",
     "tipo": "carrusel",
     "sale": "2027-01-07T10:00:00-03:00",
     "vence": null,
     "etiquetaIA": false,
     "enEspera": false,
-    "descripcion": "La moka funciona con la presión del agua caliente y tardó años en hacerse popular.\n\n¿Hay una en tu cocina?\n\nFotos: «Moka Pot», de mjhagen (https://www.flickr.com/photos/31353185@N00/3589822509), wmrice (https://www.flickr.com/photos/79366282@N00/5904034582) y Kaffeetastisch (https://www.flickr.com/photos/142146665@N02/42579816000 y https://www.flickr.com/photos/142146665@N02/42579815260), con licencia CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), recortadas y con el color ajustado. El resto, de Pexels.\n\nFuentes:\n- Imbibe: https://imbibemagazine.com/how-the-moka-pot-stood-the-test-of-time/\n- Wikipedia, cafetera moka: https://en.wikipedia.org/wiki/Moka_pot\n\n#cafe #moka #cafeencasa #historiadelcafe",
+    "descripcion": "A comienzos del siglo XX, un ingeniero fabricaba en Buenos Aires autos en serie y los vendía en cuotas.\n\n¿Conocías la historia del Anasagasti?\n\nFuentes:\n- Parabrisas, el primer auto patrio: https://parabrisas.perfil.com/noticias/historia/2017-05-25-la-historia-del-anasagasti-el-primer-auto-patrio.phtml\n- Canal 26, historia de Anasagasti: https://www.canal26.com/historia/2026/11/30/fabrico-50-autos-entre-1911-y-1915-los-vendio-en-cuotas-de-200-pesos-y-compitio-en-carreras-de-5500-kilometros-en-europa-hoy-uno-se-conserva-en-buenos-aires/\n- Billiken, la primera fábrica de autos argentina: https://billiken.lat/mi-pais/cual-es-la-historia-de-la-primera-fabrica-de-autos-argentina/\n\n#autos #historiaargentina #anasagasti #autosclasicos",
     "archivos": [
-      "media/cafe/2027-01-06-moka-ocho-lados/01.jpg",
-      "media/cafe/2027-01-06-moka-ocho-lados/02.jpg",
-      "media/cafe/2027-01-06-moka-ocho-lados/03.jpg",
-      "media/cafe/2027-01-06-moka-ocho-lados/04.jpg",
-      "media/cafe/2027-01-06-moka-ocho-lados/05.jpg",
-      "media/cafe/2027-01-06-moka-ocho-lados/06.jpg",
-      "media/cafe/2027-01-06-moka-ocho-lados/07.jpg"
+      "media/autos/2027-01-04-anasagasti-primer-auto/01.jpg",
+      "media/autos/2027-01-04-anasagasti-primer-auto/02.jpg",
+      "media/autos/2027-01-04-anasagasti-primer-auto/03.jpg",
+      "media/autos/2027-01-04-anasagasti-primer-auto/04.jpg",
+      "media/autos/2027-01-04-anasagasti-primer-auto/05.jpg",
+      "media/autos/2027-01-04-anasagasti-primer-auto/06.jpg",
+      "media/autos/2027-01-04-anasagasti-primer-auto/07.jpg"
+    ]
+  },
+  {
+    "id": "emprendimiento/2027-01-04-arcor-caramelos-arroyito",
+    "cuenta": "emprendimiento",
+    "usuario": "escalinata.ar",
+    "tipo": "carrusel",
+    "sale": "2027-01-07T10:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": false,
+    "enEspera": false,
+    "descripcion": "Arcor empezó con caramelos en Arroyito y después apostó a abastecerse de lo que necesitaba.\n\n¿Qué insumo no le puede faltar a tu negocio?\n\nFuentes:\n- Arcor, nuestra historia: https://www.arcor.com/ar/nuestra-historia\n- Forbes Argentina: https://www.forbesargentina.com/editorial/la-historia-una-dulce-conquista-n1271\n- iProfesional, Fulvio Pagani: https://www.iprofesional.com/management/448798-todos-comimos-arcor-pero-pocos-saben-como-se-construyo-la-historia-de-fulvio-pagani\n- El Cronista: https://www.cronista.com/apertura/empresas/empezaron-con-una-panaderia-y-crearon-la-golosina-preferida-de-los-argentinos-hoy-exportan-a-120-paises\n\n#emprender #pymes #arcor #negocios",
+    "archivos": [
+      "media/emprendimiento/2027-01-04-arcor-caramelos-arroyito/01.jpg",
+      "media/emprendimiento/2027-01-04-arcor-caramelos-arroyito/02.jpg",
+      "media/emprendimiento/2027-01-04-arcor-caramelos-arroyito/03.jpg",
+      "media/emprendimiento/2027-01-04-arcor-caramelos-arroyito/04.jpg",
+      "media/emprendimiento/2027-01-04-arcor-caramelos-arroyito/05.jpg",
+      "media/emprendimiento/2027-01-04-arcor-caramelos-arroyito/06.jpg"
     ]
   },
   {
@@ -687,42 +706,65 @@
     ]
   },
   {
-    "id": "emprendimiento/2027-01-04-arcor-caramelos-arroyito",
-    "cuenta": "emprendimiento",
-    "usuario": "escalinata.ar",
+    "id": "cafe/2027-01-06-moka-ocho-lados",
+    "cuenta": "cafe",
+    "usuario": "cafedeorigen.ar",
     "tipo": "carrusel",
     "sale": "2027-01-07T10:00:00-03:00",
     "vence": null,
     "etiquetaIA": false,
     "enEspera": false,
-    "descripcion": "Arcor empezó con caramelos en Arroyito y después apostó a abastecerse de lo que necesitaba.\n\n¿Qué insumo no le puede faltar a tu negocio?\n\nFuentes:\n- Arcor, nuestra historia: https://www.arcor.com/ar/nuestra-historia\n- Forbes Argentina: https://www.forbesargentina.com/editorial/la-historia-una-dulce-conquista-n1271\n- iProfesional, Fulvio Pagani: https://www.iprofesional.com/management/448798-todos-comimos-arcor-pero-pocos-saben-como-se-construyo-la-historia-de-fulvio-pagani\n- El Cronista: https://www.cronista.com/apertura/empresas/empezaron-con-una-panaderia-y-crearon-la-golosina-preferida-de-los-argentinos-hoy-exportan-a-120-paises\n\n#emprender #pymes #arcor #negocios",
+    "descripcion": "La moka funciona con la presión del agua caliente y tardó años en hacerse popular.\n\n¿Hay una en tu cocina?\n\nFotos: «Moka Pot», de mjhagen (https://www.flickr.com/photos/31353185@N00/3589822509), wmrice (https://www.flickr.com/photos/79366282@N00/5904034582) y Kaffeetastisch (https://www.flickr.com/photos/142146665@N02/42579816000 y https://www.flickr.com/photos/142146665@N02/42579815260), con licencia CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), recortadas y con el color ajustado. El resto, de Pexels.\n\nFuentes:\n- Imbibe: https://imbibemagazine.com/how-the-moka-pot-stood-the-test-of-time/\n- Wikipedia, cafetera moka: https://en.wikipedia.org/wiki/Moka_pot\n\n#cafe #moka #cafeencasa #historiadelcafe",
     "archivos": [
-      "media/emprendimiento/2027-01-04-arcor-caramelos-arroyito/01.jpg",
-      "media/emprendimiento/2027-01-04-arcor-caramelos-arroyito/02.jpg",
-      "media/emprendimiento/2027-01-04-arcor-caramelos-arroyito/03.jpg",
-      "media/emprendimiento/2027-01-04-arcor-caramelos-arroyito/04.jpg",
-      "media/emprendimiento/2027-01-04-arcor-caramelos-arroyito/05.jpg",
-      "media/emprendimiento/2027-01-04-arcor-caramelos-arroyito/06.jpg"
+      "media/cafe/2027-01-06-moka-ocho-lados/01.jpg",
+      "media/cafe/2027-01-06-moka-ocho-lados/02.jpg",
+      "media/cafe/2027-01-06-moka-ocho-lados/03.jpg",
+      "media/cafe/2027-01-06-moka-ocho-lados/04.jpg",
+      "media/cafe/2027-01-06-moka-ocho-lados/05.jpg",
+      "media/cafe/2027-01-06-moka-ocho-lados/06.jpg",
+      "media/cafe/2027-01-06-moka-ocho-lados/07.jpg"
     ]
   },
   {
-    "id": "autos/2027-01-04-anasagasti-primer-auto",
-    "cuenta": "autos",
-    "usuario": "cajadecambiosar",
-    "tipo": "carrusel",
-    "sale": "2027-01-07T10:00:00-03:00",
+    "id": "finanzas/2027-01-05-quien-es-desocupado",
+    "cuenta": "finanzas",
+    "usuario": "platacontada",
+    "tipo": "reel",
+    "sale": "2027-01-08T10:00:00-03:00",
     "vence": null,
-    "etiquetaIA": false,
+    "etiquetaIA": true,
     "enEspera": false,
-    "descripcion": "A comienzos del siglo XX, un ingeniero fabricaba en Buenos Aires autos en serie y los vendía en cuotas.\n\n¿Conocías la historia del Anasagasti?\n\nFuentes:\n- Parabrisas, el primer auto patrio: https://parabrisas.perfil.com/noticias/historia/2017-05-25-la-historia-del-anasagasti-el-primer-auto-patrio.phtml\n- Canal 26, historia de Anasagasti: https://www.canal26.com/historia/2026/11/30/fabrico-50-autos-entre-1911-y-1915-los-vendio-en-cuotas-de-200-pesos-y-compitio-en-carreras-de-5500-kilometros-en-europa-hoy-uno-se-conserva-en-buenos-aires/\n- Billiken, la primera fábrica de autos argentina: https://billiken.lat/mi-pais/cual-es-la-historia-de-la-primera-fabrica-de-autos-argentina/\n\n#autos #historiaargentina #anasagasti #autosclasicos",
+    "descripcion": "Ocupado, desocupado e inactivo no quieren decir lo mismo. El INDEC lo mide con la Encuesta Permanente de Hogares (EPH), en aglomerados urbanos.\n\n¿Lo sabías?\n\nContenido educativo. No es asesoramiento financiero.\n\nFuentes:\n- INDEC, mercado de trabajo: https://www.indec.gob.ar/uploads/informesdeprensa/mercado_trabajo_eph_3trim26391DC18BAC.pdf\n- Chequeado: https://chequeado.com/el-explicador/como-se-elaboran-los-datos-sobre-desempleo-en-la-argentina/\n\n#economia #empleo #indec #educacionfinanciera",
     "archivos": [
-      "media/autos/2027-01-04-anasagasti-primer-auto/01.jpg",
-      "media/autos/2027-01-04-anasagasti-primer-auto/02.jpg",
-      "media/autos/2027-01-04-anasagasti-primer-auto/03.jpg",
-      "media/autos/2027-01-04-anasagasti-primer-auto/04.jpg",
-      "media/autos/2027-01-04-anasagasti-primer-auto/05.jpg",
-      "media/autos/2027-01-04-anasagasti-primer-auto/06.jpg",
-      "media/autos/2027-01-04-anasagasti-primer-auto/07.jpg"
+      "media/finanzas/2027-01-05-quien-es-desocupado/reel.mp4"
+    ]
+  },
+  {
+    "id": "emprendimiento/2027-01-07-por-que-se-llaman-unicornios",
+    "cuenta": "emprendimiento",
+    "usuario": "escalinata.ar",
+    "tipo": "reel",
+    "sale": "2027-01-08T10:00:00-03:00",
+    "vence": null,
+    "etiquetaIA": true,
+    "enEspera": false,
+    "descripcion": "El nombre salió de una nota de 2013 sobre startups (empresas emergentes) muy valiosas.\n\n¿Qué otra palabra del mundo emprendedor querés que expliquemos?\n\nFuentes:\n- TechCrunch, la nota original: https://techcrunch.com/2013/11/02/welcome-to-the-unicorn-club/\n- NPR: https://www.npr.org/2019/08/12/736643714/with-so-many-startups-growing-into-unicorns-can-they-still-be-magical\n- TechCrunch, diez años después: https://techcrunch.com/2024/01/18/welcome-back-to-the-unicorn-club-10-years-later/\n- Corporate Finance Institute, valuación: https://corporatefinanceinstitute.com/resources/valuation/valuation/\n\n#emprender #startups #unicornio #negocios",
+    "archivos": [
+      "media/emprendimiento/2027-01-07-por-que-se-llaman-unicornios/reel.mp4"
+    ]
+  },
+  {
+    "id": "cafe/2027-01-08-dos-precios-arabica-robusta",
+    "cuenta": "cafe",
+    "usuario": "cafedeorigen.ar",
+    "tipo": "reel",
+    "sale": "2027-01-08T10:00:00-03:00",
+    "vence": "2027-03-31T00:00:00-03:00",
+    "etiquetaIA": true,
+    "enEspera": false,
+    "descripcion": "Arábica y robusta tienen referencias distintas, en mercados y unidades distintas.\n\n¿Sabés qué variedad hay en tu café?\n\nFuentes:\n- FAO, café: https://www.fao.org/coffee/es\n- ICE, contrato de arábica: https://www.ice.com/products/15/Coffee-C-Futures\n- ICE, contrato de robusta: https://www.ice.com/products/37089079/Robusta-Coffee-Futures\n- ICE, equivalencia de toneladas y libras: https://www.ice.com/publicdocs/regulatory_filings/25-157_Coffee_C_Metric_Futures_.pdf\n- Organización Internacional del Café, informe de octubre de 2025: https://www.ico.org/documents/cy2025-26/cmr-1025-c.pdf\n\n#cafe #cafearabica #cafedeorigen #mercadodelcafe",
+    "archivos": [
+      "media/cafe/2027-01-08-dos-precios-arabica-robusta/reel.mp4"
     ]
   }
 ]
